@@ -2,11 +2,11 @@
 
 **GRP-A3 · Project 9**
 
-| Team member | ID | Role |
-|-------------|----|------|
-| Md. Ataur Rahman | 2511936 | Cloud Researcher |
-| Md. Zahirul Islam Nahid | 2511925 | Cloud Engineer |
-| Md. Saifur Rahman | 2221902 | Cloud Engineer |
+| Team member | ID | GitHub | Role | Contribution |
+|-------------|----|--------|------|--------------|
+| Md. Ataur Rahman | 2511936 | [@ataur28](https://github.com/ataur28) | Cloud Researcher | Research, and AI model development: training and evaluating the six CNN models |
+| Md. Zahirul Islam Nahid | 2511925 | [@zahirulnahid](https://github.com/zahirulnahid) | Cloud Engineer | Web app, REST API and AWS cloud deployment |
+| Md. Saifur Rahman | 2221902 | [@saifur-rahman999](https://github.com/saifur-rahman999) | Cloud Engineer | Cloud engineering |
 
 ## Project details
 - **Dataset:** about 17,000 dermatological images in **16 classes**. The split files hold 17,856 images.
