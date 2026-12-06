@@ -140,8 +140,8 @@ Python is **not** needed to run the app. It is only needed for the optional mode
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/<your-username>/<repo-name>.git
-cd <repo-name>/api
+git clone https://github.com/zahirulnahid/skin-disease-recognition-dl.git
+cd skin-disease-recognition-dl/api
 ```
 
 ### 2. Install dependencies
@@ -321,7 +321,7 @@ Then set `MODELS=DenseNet121,ResNet50` in `api/.env` and restart. The web UI wil
 3. SSH in and run:
    ```bash
    sudo dnf install -y git        # Ubuntu: sudo apt install -y git
-   git clone https://github.com/<your-username>/<repo-name>.git app
+   git clone https://github.com/zahirulnahid/skin-disease-recognition-dl.git app
    cd app/api && bash deploy/setup-ec2.sh
    ```
 The script installs Node.js and nginx, adds swap, creates `.env` with a random API key, and runs the app as a

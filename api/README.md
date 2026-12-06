@@ -55,7 +55,7 @@ npm start
 ```bash
 ssh -i your-key.pem ec2-user@<EC2_PUBLIC_IP>     # Ubuntu: ubuntu@...
 sudo dnf install -y git                          # Ubuntu: sudo apt install -y git
-git clone https://github.com/<you>/<repo>.git skin-cancer
+git clone https://github.com/zahirulnahid/skin-disease-recognition-dl.git skin-cancer
 cd skin-cancer/api
 bash deploy/setup-ec2.sh
 ```

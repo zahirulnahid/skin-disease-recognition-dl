@@ -2,7 +2,7 @@
 # One-shot setup for an AWS free-tier EC2 instance. No Docker.
 # Works on: Amazon Linux 2023 (default AMI) and Ubuntu 22.04 / 24.04 — x86_64 or arm64 (t2/t3/t4g.micro).
 #
-#   git clone <your-repo-url> skin-cancer && cd skin-cancer/api && bash deploy/setup-ec2.sh
+#   git clone https://github.com/zahirulnahid/skin-disease-recognition-dl.git skin-cancer && cd skin-cancer/api && bash deploy/setup-ec2.sh
 #
 # Safe to re-run after `git pull` - updates deps and restarts the service.
 set -euo pipefail
