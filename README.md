@@ -44,6 +44,12 @@ through ONNX Runtime in Node.js, so you don't need Python, TensorFlow or a GPU t
 > ⚠️ **Research prototype — not a medical device.** Predictions are not a diagnosis. Anyone with a skin concern
 > should see a dermatologist.
 
+<p align="center">
+  <img src="docs/screenshots/03-result.png" alt="Web app showing a prediction result" width="560">
+  &nbsp;
+  <img src="docs/screenshots/04-mobile-dark.png" alt="Mobile view in dark mode" width="200">
+</p>
+
 ---
 
 ## Table of contents
@@ -114,12 +120,14 @@ Per-class reports, confusion matrices and training curves are in [`training/resu
 │   │   └── metrics.json          test metrics shown in the UI and API
 │   ├── convert/                  Keras → ONNX conversion script (only needed for other models)
 │   ├── deploy/setup-ec2.sh       AWS EC2 setup script
+│   ├── scripts/screenshots.js    regenerates the README screenshots (dev only)
 │   ├── .env.example              configuration template
 │   └── package.json
 ├── training/
 │   ├── keras_models/             original Keras checkpoints (*.keras). NOT in the repo, see note below
 │   ├── data_splits/              train / validation / test split CSVs, class_names.json
 │   └── results/<Model>/          classification report, confusion matrix, training curves
+├── docs/screenshots/             web app screenshots used in this README
 └── samples/                      example image for testing
 ```
 
@@ -178,13 +186,65 @@ To stop the server, press `Ctrl + C` in the terminal.
 For development with auto-restart on file changes, use `npm run dev`.
 
 ## Using the web app
-1. Click the upload box and pick a photo, **drag** a photo onto it, or **copy an image and press Ctrl+V / ⌘V** on the page.
-   For example, right-click a photo on a website, choose *Copy image*, then paste.
-2. If more than one model is loaded, choose one from **Model**, or choose *Ensemble* to average them.
-3. Press **Analyse image**. The most likely condition appears with the top 5 probabilities.
+Start the server (`npm start` in the `api/` folder), then open **http://localhost:3000/**.
 
-Leave **API key** empty when running locally, unless you set `API_KEY` in `.env`.
-A test image is included at [`samples/psoriasis.jpg`](samples/psoriasis.jpg). See the API example below for what the model returns for it.
+### Step 1: Open the app
+The page shows an upload box, a **Model** menu and an **API key** field. The **Analyse image** button stays disabled
+until you add a photo.
+
+<img src="docs/screenshots/01-home.png" alt="Home screen with empty upload box" width="640">
+
+### Step 2: Add a photo
+Use any of these three ways:
+- **Click** *Choose a photo* and pick an image file (JPG, PNG, WebP, up to 8 MB). On a phone you can also take a photo
+  with the camera.
+- **Drag** an image file from your computer onto the dashed box.
+- **Paste** an image with **Ctrl+V** (Windows/Linux) or **⌘V** (Mac). For example, right-click a photo on a
+  website, choose *Copy image*, then paste it on the page.
+
+A preview appears and the button turns blue.
+
+<img src="docs/screenshots/02-image-selected.png" alt="Photo selected and shown as a preview" width="640">
+
+**Tips for a better result:** use a clear, well-lit, in-focus **close-up** of the affected area, and avoid filters.
+The model was trained on close-up dermatological images, so whole-body photos are less reliable.
+
+### Step 3: Choose the model (optional)
+- **Model:** the default is DenseNet121. If the server loads more than one model (see
+  [Configuration](#configuration)), you can choose another one, or **Ensemble** to average all loaded models.
+- **API key:** leave it **empty** when running locally. Fill it in only if the server has `API_KEY` set, for
+  example on AWS. The browser remembers it.
+
+### Step 4: Press "Analyse image" and read the result
+After about a second, a result card appears with:
+- **Most likely:** the top predicted condition and the model's confidence.
+- **Top 5 conditions** with probability bars.
+- The model used and the inference time.
+
+<img src="docs/screenshots/03-result.png" alt="Result card with top prediction and probability bars" width="640">
+
+**How to read the confidence:** a high top probability (for example above 70 %) means the model is fairly sure. A
+low top probability with several close runners-up, as in the screenshot above, means the model is **unsure** and the
+result should not be relied on. The screenshot uses [`samples/psoriasis.jpg`](samples/psoriasis.jpg), a whole-back
+photo of psoriasis that the model gets **wrong**. It ranks Eczema first and Psoriasis fourth, with low confidence.
+Psoriasis and Eczema are the model's most-confused pair (see [Model performance](#model-performance)).
+
+To analyse another photo, add a new one and press **Analyse image** again.
+
+### On a phone
+The page works on mobile browsers and follows the phone's light or dark theme. To use it from a phone on the same
+Wi-Fi network, open `http://<your-computer's-IP>:3000/`. The server must listen on `HOST=0.0.0.0`, which is the
+default when there is no `api/.env` (`.env.example` sets `127.0.0.1`). Windows may ask you to allow Node.js through the firewall.
+When deployed to AWS, use `http://<EC2_PUBLIC_IP>/`.
+
+<img src="docs/screenshots/04-mobile-dark.png" alt="Mobile view in dark mode" width="300">
+
+### Updating the screenshots
+The screenshots are generated with your installed Chrome or Edge. With the server running:
+```bash
+cd api
+npm run screenshots -- path/to/photo.jpg      # saves to docs/screenshots/
+```
 
 ## Using the REST API
 Base URL locally: `http://localhost:3000`

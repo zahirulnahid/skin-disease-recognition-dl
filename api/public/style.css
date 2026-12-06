@@ -49,7 +49,7 @@ button:disabled { opacity: .45; cursor: not-allowed; }
 #bars li { display: grid; grid-template-columns: 1fr auto; gap: 2px 12px; font-size: .92rem; }
 #bars .name { text-transform: capitalize; }
 #bars .pct { font-variant-numeric: tabular-nums; color: var(--muted); }
-#bars .track { grid-column: 1 / -1; height: 8px; background: var(--bar-bg); border-radius: 4px; overflow: hidden; }
-#bars .fill { height: 100%; background: var(--bar); border-radius: 4px; }
+#bars .track { display: block; grid-column: 1 / -1; height: 8px; background: var(--bar-bg); border-radius: 4px; overflow: hidden; }
+#bars .fill { display: block; height: 100%; background: var(--bar); border-radius: 4px; }
 .meta { margin: 16px 0 0; font-size: .8rem; color: var(--muted); }
 .disclaimer { font-size: .82rem; color: var(--muted); text-align: center; }
