@@ -1,0 +1,8 @@
+# Raw Keras checkpoints are 50-255 MB (GitHub rejects files > 100 MB).
+# The API uses the converted api/models/*.onnx files instead.
+*.keras
+node_modules/
+.env
+.venv/
+__pycache__/
+*.pyc

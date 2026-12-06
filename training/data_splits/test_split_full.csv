@@ -1,0 +1,1787 @@
+filepath,label,class_id
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_70_16_BA-impetigo (5).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/wrinkles4.png,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/aug_0_6452.jpg,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/Rosacea_241.jpg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/Psoriasis/Psoriasis-nails-15.jpeg,Psoriasis,3
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/30.jpg,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/wrinkles29.png,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/Ringworm/tinea-hand-dorsum-65.jpeg,Ringworm,5
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_488_img80.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_568_PUPPP-17.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/Eczema_67 copy.jpg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/aug_0_8001.jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_244_BA- cellulitis (35).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_473_hives-Urticaria-Acute-78.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/aug_0_1931.jpg,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/1_20.jpg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_370_BA- cellulitis (96).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/Psoriasis/psoriasis-palms-soles-92.jpeg,Psoriasis,3
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/normal_ba98cc9f23859ec92691_jpg.rf.1bcd5922352b48eadb738d1fcbb3b935.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/acne-infantile-15.jpeg,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_532_img288.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_547_33_BA-impetigo (53).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/55646.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/aug_0_3473.jpg,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/89.jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_6_dermagraphism-22.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/Vitiligo/Image171.jpeg,Vitiligo,8
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/Acne_150.jpg,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/aug_254_herpes-type-2-primary-36.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/aug_343_warts-mouth-3.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/normal_139ee79583410327f0d9_jpg.rf.96f134fc57e0f7c106ea7ed7af0fba41.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/Vitiligo/Image330.jpeg,Vitiligo,8
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_103_BA- cellulitis (52).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/Vitiligo/Image574.jpeg,Vitiligo,8
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/aug_0_9313.jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_404_hives-Urticaria-Acute-1.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/aug_145_AIDS-59.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/Ringworm/tinea-versicolor-178.jpeg,Ringworm,5
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_599_cat-bite-3.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/aug_0_1475.jpg,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_320_BA- cellulitis (121).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_346_50_BA-impetigo (38).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/t-eczema-nummular-92.jpg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/Psoriasis/Psoriasis-Hand-10.jpeg,Psoriasis,3
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/aug_0_8458.jpg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/Vitiligo/Image611.jpeg,Vitiligo,8
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_142_PUPPP-2.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/Ringworm/tinea-incognito-3.jpeg,Ringworm,5
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_240_scabies-155.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/IMG20230807183245.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/Rosacea_33.jpg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/skin_cancer/basal-cell-carcinoma-lesion-118.jpeg,skin_cancer,13
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_49_87_BA-impetigo (62).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/eczema-nummular-9.jpeg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/acne123.png,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/Psoriasis/psoriasis-palms-soles-120.jpeg,Psoriasis,3
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/normal_fe6bd0ca065541419322_jpg.rf.58a8dccd0a6a55a3d6def172d9d947c0.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/Rosacea_187.jpg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/Acne_281.jpg,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/Ringworm/tinea-scalp-49.jpeg,Ringworm,5
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/aug_0_7265.jpg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_465_87_BA-impetigo (62).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_21_hives-Urticaria-Acute-63.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/wrinkles73.png,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/aug_0_6329.jpg,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/aug_45_herpes-type-2-primary-10.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/Eczema_76 copy.jpg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/Vitiligo/Image319.jpeg,Vitiligo,8
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/normal_a2acd5c0b261b2aa5cb9_jpg.rf.8101f15432f23ce66fd93b9a38b19804.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/aug_0_7003.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_41_48_BA-impetigo (17).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/skin_cancer/basal-cell-carcinoma-pigmented-1.jpeg,skin_cancer,13
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/t-eczema-histology-2.jpg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/Psoriasis/Psoriasis-Chronic-Plaque-190.jpeg,Psoriasis,3
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/83.jpg,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_196_53_BA-impetigo (42).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_329_BA- cellulitis (2).png,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/rosacea-88.jpeg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/Ringworm/tinea-groin-44.jpeg,Ringworm,5
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_15_71_BA-impetigo (55).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_358_img170.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/skin_cancer/basal-cell-carcinoma-lesion-81.jpeg,skin_cancer,13
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/aug_296_AIDS-6.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/aug_143_genital-warts-62.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_420_spider-bite-13.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_544_img1260.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/normal_abceda67e21d88c011d5_jpg.rf.7fcfc9d188ba467315b65e90781832b4.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/aug_0_8610.jpg,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/aug_0_1856.jpg,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/skin_cancer/295.jpg,skin_cancer,13
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/aug_0_5094.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/Ringworm/tinea-hand-dorsum-51.jpeg,Ringworm,5
+/content/skin_diseases_extracted/skin_assesment_dataset/Psoriasis/psoriasis-scalp-44.jpeg,Psoriasis,3
+/content/skin_diseases_extracted/skin_assesment_dataset/skin_cancer/ctcl-71.jpeg,skin_cancer,13
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/Eczema_19 copy.jpg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/Vitiligo/Image274.jpeg,Vitiligo,8
+/content/skin_diseases_extracted/skin_assesment_dataset/Psoriasis/Psoriasis-treatment-5.jpeg,Psoriasis,3
+/content/skin_diseases_extracted/skin_assesment_dataset/Ringworm/tinea-groin-125.jpeg,Ringworm,5
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/normal_84ded48d7b3ac1310401_jpg.rf.6cc1b3f7424c28fb0ef01e7da627c2e4.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/skin_cancer/basal-cell-carcinoma-lesion-79.jpeg,skin_cancer,13
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_514_hives-Urticaria-Acute-90.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/skin_cancer/basal-cell-carcinoma-lesion-60.jpeg,skin_cancer,13
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_492_17_BA-impetigo (66).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/Psoriasis/psoriasis-palms-soles-13.jpeg,Psoriasis,3
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/acne-open-comedo-32.jpeg,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/aug_0_4569.jpg,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/skin_cancer/78.jpg,skin_cancer,13
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_66_69_BA-impetigo (54).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_569_img968.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_561_img55.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_514_32_BA-impetigo (85).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_171_91_BA-impetigo (16).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/ea45b08a-f7e8-4fd0-89ee-88f643a52289.jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/41_BA-impetigo (89).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/aug_0_7591.jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/wrinkles128.png,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/wrinkles34.png,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_81_img92.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/aug_0_7923.jpg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/t-eczema-nummular-135.jpg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/Ringworm/tinea-groin-79.jpeg,Ringworm,5
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/Image_160.png,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/Psoriasis/3562__ProtectWyJQcm90ZWN0Il0_FocusFillWzI5NCwyMjIsInkiLDg1XQ.jpeg,Psoriasis,3
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/aug_0_5676.jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/rosacea-0017__ProtectWyJQcm90ZWN0Il0_FocusFillWzI5NCwyMjIsInkiLDg1XQ.jpeg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_53_BA- cellulitis (112).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/Ringworm/tinea-foot-webs-39.jpeg,Ringworm,5
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_425_scabies-1.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/acne167.png,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/aug_0_5574.jpg,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/Acne_66.jpg,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/Vitiligo/Image609.jpeg,Vitiligo,8
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/Rosacea_304.jpg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/aug_142_molluscum-contagiosum-143.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/acne161.png,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/wrinkles152.png,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/Eczema_393 copy.jpg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/Ringworm/tinea-versicolor-146.jpeg,Ringworm,5
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/angioedema-25.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/Psoriasis/Psoriasis-HIV-3.jpeg,Psoriasis,3
+/content/skin_diseases_extracted/skin_assesment_dataset/skin_cancer/ctcl-102.jpeg,skin_cancer,13
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/aug_0_7403.jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/t-eczema-hand-118.jpg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/189.jpg,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/skin_cancer/187.jpg,skin_cancer,13
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_340_77_BA-impetigo (47).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/Vitiligo/Image715.jpeg,Vitiligo,8
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_421_51_BA-impetigo (71).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/1_18.jpg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_431_4_BA-impetigo (34).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/skin_cancer/malignant-melanoma-172.jpeg,skin_cancer,13
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/ro85_jpg.rf.5ec3a215f6b4ebd38fe48451748bac0e.jpg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_573_img466.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/skin_cancer/178.jpg,skin_cancer,13
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_288_hives-Urticaria-Acute-80.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/aug_130_molluscum-contagiosum-166.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/normal_6bc6b15647a02e966eae_jpg.rf.d39acf03af213f94afe23ad61e2bc7c4.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/rosacea-7.jpeg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/Ringworm/tinea-groin-47.jpeg,Ringworm,5
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_76_52_BA-impetigo (17).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/IMG_3234.JPG,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_493_BA- cellulitis (111).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/05AtopicLichenification.jpeg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/skin_cancer/basal-cell-carcinoma-pigmented-8.jpeg,skin_cancer,13
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_486_BA- cellulitis (77).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_322_63_BA-impetigo (33).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/normal_b5c20aec6bced8d3a60a_jpg.rf.fabe3d483743f62f3c956350c0fda095.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/t-eczema-nummular-160.jpg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_379_tick-bite-12.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/he95_jpg.rf.80f69a7042118ac32fc59fdb1e97545d.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/aug_52_molluscum-contagiosum-110.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/Psoriasis/psoriasis-pustular-generalized-52.jpeg,Psoriasis,3
+/content/skin_diseases_extracted/skin_assesment_dataset/Ringworm/tinea-body-182.jpeg,Ringworm,5
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_540_BA- cellulitis (27).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/Psoriasis/psoriasis-palms-soles-175.jpeg,Psoriasis,3
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/Acne_396.jpg,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_39_75_BA-impetigo (28).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_322_spider-bite-20.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/aug_68_herpes-type-2-primary-6.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/Psoriasis/Psoriasis-Chronic-Plaque-12.jpeg,Psoriasis,3
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/IMG20230610180126.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_507_img17.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_294_91_BA-impetigo (16).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_293_spider-bite-1.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/aug_0_9844.jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/aug_103_herpes-type-2-recurrent-19.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_464_BA- cellulitis (100).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/wrinkles81.png,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_64_BA- cellulitis (144).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/aug_0_2817.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/aug_0_1286.jpg,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/he88_jpg.rf.8f40de97709fee819c0374fe303b1033.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/normal_62ac55f522e7df1333dc_jpg.rf.071bfb317724c53d0c5755b333fc8a05.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/Psoriasis/Psoriasis-Anus-6.jpeg,Psoriasis,3
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/aug_0_3009.jpg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_442_BA- cellulitis (71).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/aug_0_6851.jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/aug_0_3187.jpg,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/aug_0_6205.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_537_hives-Urticaria-Acute-82.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/129.jpg,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_436_lyme-disease-25.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/Psoriasis/psoriasis-pustular-generalized-40.jpeg,Psoriasis,3
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_71_img423.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_169_img833.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_237_68_BA-impetigo (86).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/rosacea-46.jpeg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/aug_0_4464.jpg,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_546_img183.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/Eczema_365 copy.jpg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/Acne_300.jpg,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/aug_164_genital-warts-19.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/aug_0_7905.jpg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_191_hives-Urticaria-Acute-81.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/aug_0_1951.jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_189_81_BA-impetigo (43).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/aug_246_bacterial-vaginosis-3.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/aug_0_6003.jpg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/Psoriasis/scalp-psoriasis-0011__ProtectWyJQcm90ZWN0Il0_FocusFillWzI5NCwyMjIsIngiLDFd.jpeg,Psoriasis,3
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_208_59_BA-impetigo (6).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/Acne_41.jpg,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/skin_cancer/basal-cell-carcinoma-superficial-50.jpeg,skin_cancer,13
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_257_50_BA-impetigo (38).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/Acne_95.jpg,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/aug_0_4158.jpg,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/aug_0_6846.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/aug_0_5651.jpg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_76_BA- cellulitis (109).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_545_PUPPP-10.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_243_9_BA-impetigo (42).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/rosacea-57.jpeg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_64_dermagraphism-38.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_0_BA- cellulitis (35).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_109_BA- cellulitis (35).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_138_erythema-annulare-centrifugum-11.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/Ringworm/tinea-foot-plantar-44.jpeg,Ringworm,5
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/normal_395d1bf0d8df796280dd_jpg.rf.45534ea4a1f56844c2d0bdb68c93dce0.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/Ringworm/tinea-foot-dorsum-47.jpeg,Ringworm,5
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_394_img630.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/ro73_jpg.rf.79a05d1fb3b19e9e7c2d7a8cbaa61149.jpg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/07rosaceaTreated091806OK.jpeg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/Eczema_177 copy.jpg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/e62a2b95-54bc-44fa-97a8-345368c8c842.jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/Vitiligo/Image259.jpeg,Vitiligo,8
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/Eczema_156 copy.jpg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_509_Urticaria-Vasculitis-16.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_575_hives-Urticaria-Acute-12.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/Vitiligo/vitiligo-34__ProtectWyJQcm90ZWN0Il0_FocusFillWzI5NCwyMjIsIngiLDFd.jpeg,Vitiligo,8
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_40_scabies-121.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_327_BA- cellulitis (102).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/aug_0_9690.jpg,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_575_22_BA-impetigo (55).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_474_BA- cellulitis (46).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_541_tick-bite-44.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/aug_0_4595.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/aug_0_992.jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/aug_0_3510.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/05Atopic0712046.jpeg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/he93_jpg.rf.724af797b1f815ac95e95299929e5cab.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/skin_cancer/69.jpg,skin_cancer,13
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/normal_79efe949d5d4b1ca655a_jpg.rf.fcd80c0be563897d88787eb2cb38b945.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/aug_0_8750.jpg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_533_img88.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/skin_cancer/basal-cell-carcinoma-nose-73.jpeg,skin_cancer,13
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_17_img273.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_528_5_BA-impetigo (27).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/rosacea-nose-57.jpeg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/aug_218_molluscum-contagiosum-114.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/rosacea-nose-40.jpeg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/Ringworm/tinea-groin-106.jpeg,Ringworm,5
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/Eczema_281 copy.jpg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/t-eczema-hand-183.jpg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/aug_0_6829.jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/he82_jpg.rf.005c0ea794b1fb02c12f7b34449a6707.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/Ringworm/tinea-hand-dorsum-52.jpeg,Ringworm,5
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/Acne_192.jpg,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_601_tick-bite-35.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/skin_cancer/basal-cell-nevus-syndrome-5.jpeg,skin_cancer,13
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_387_38_BA-impetigo (60).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/Psoriasis/psoriasis-erythrodermic-3.jpeg,Psoriasis,3
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/acne72.png,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/acne25.png,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/aug_0_9971.jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/aug_0_4302.jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/Vitiligo/Image273.jpeg,Vitiligo,8
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/aug_0_6913.jpg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/aug_0_2.jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/aug_267_pearly-penile-papules-9.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_450_img607.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/Psoriasis/scalp-psoriasis-0025__ProtectWyJQcm90ZWN0Il0_FocusFillWzI5NCwyMjIsIngiLDFd.jpeg,Psoriasis,3
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_242_pubic-lice-42.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/skin_cancer/basal-cell-carcinoma-superficial-23.jpeg,skin_cancer,13
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/aug_0_4013.jpg,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_165_tick-bite-51.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_357_img291.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_133_dermatitis-swimming-17.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_108_img603.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/45.jpg,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/aug_0_823.jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/he88_jpg.rf.c077f784add25a8b64bb89aad0f89365.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/Psoriasis/Psoriasis-treatment-6.jpeg,Psoriasis,3
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_345_BA- cellulitis (49).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/Rosacea_272.jpg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/he27_jpg.rf.780be8541de5d4d5ecfdb548b7180d1c.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/12.jpg,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/200.jpg,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_432_img117.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/AIDS-8.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/aug_0_6292.jpg,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/aug_0_1980.jpg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_61_tick-bite-41.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_33_hives-Urticaria-Acute-59.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_509_scabies-111.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/aug_0_3790.jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_325_hives-Urticaria-Acute-83.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_91_BA- cellulitis (52).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/Vitiligo/Image359.jpeg,Vitiligo,8
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_407_BA- cellulitis (103).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_236_img633.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/skin_cancer/basal-cell-carcinoma-lesion-108.jpeg,skin_cancer,13
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/aug_0_9899.jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/Rosacea_191.jpg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/aug_0_3428.jpg,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/aug_0_8027.jpg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/normal_85bc6e5799eaf14272e2_jpg.rf.d789f2b47a845f8e9279f92632ba0b64.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/Eczema_288 copy.jpg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/aug_0_3663.jpg,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_558_lyme-disease-11.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/aug_200_herpes-type-2-primary-55.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_168_36_BA-impetigo (30).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/aug_121_genital-warts-124.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/Ringworm/tinea-body-154.jpeg,Ringworm,5
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_390_dermagraphism-38.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_562_img106.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/Psoriasis/Psoriasis-Guttate-48.jpeg,Psoriasis,3
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/aug_0_8305.jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/aug_0_3993.jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/Rosacea_263.jpg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_24_img383.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_457_BA- cellulitis (46).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_464_fire-ants-11.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_327_BA- cellulitis (91).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/Acne_397.jpg,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/aug_0_7940.jpg,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_0_angioedema-3.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/skin_cancer/basal-cell-carcinoma-lip-7.jpeg,skin_cancer,13
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/aug_47_AIDS-17.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/Ringworm/tinea-beard-16.jpeg,Ringworm,5
+/content/skin_diseases_extracted/skin_assesment_dataset/Psoriasis/psoriasis-scalp-79.jpeg,Psoriasis,3
+/content/skin_diseases_extracted/skin_assesment_dataset/Ringworm/tinea-face-63.jpeg,Ringworm,5
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/aug_0_821.jpg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/aug_0_7008.jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/aug_0_4358.jpg,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_513_scabies-191.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/t-eczema-hand-141.jpg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/normal_e0e23f4f3177a3093698_jpg.rf.daffdc1df23f596ad5cc06a24d25228c.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/istockphoto-1184191398-612x612_jpg.rf.f2ff7fd5eacaadf7a03ea4e05f2486d2.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/skin_cancer/melanoma-mimic-13.jpeg,skin_cancer,13
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/aug_0_1911.jpg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_303_BA- cellulitis (139).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/aug_228_molluscum-contagiosum-39.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_442_img905.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/skin_cancer/ctcl-119.jpeg,skin_cancer,13
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_482_sea-urchin-sting-3.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/rosacea-6.jpeg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/105.jpg,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_295_tick-bite-5.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_467_lyme-disease-28.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_487_scabies-109.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/aug_320_genital-warts-9.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/Eczema_238 copy.jpg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_168_hives-Urticaria-Acute-24.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/aug_0_2260.jpg,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/Rosacea_175.jpg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/Ringworm/tinea-versicolor-188.jpeg,Ringworm,5
+/content/skin_diseases_extracted/skin_assesment_dataset/Ringworm/tinea-versicolor-126.jpeg,Ringworm,5
+/content/skin_diseases_extracted/skin_assesment_dataset/Ringworm/tinea-incognito-38.jpeg,Ringworm,5
+/content/skin_diseases_extracted/skin_assesment_dataset/Ringworm/tinea-palm-34.jpeg,Ringworm,5
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/rosacea-73.jpeg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/skin_cancer/malignant-melanoma-80.jpeg,skin_cancer,13
+/content/skin_diseases_extracted/skin_assesment_dataset/Psoriasis/Psoriasis-Guttate-12.jpeg,Psoriasis,3
+/content/skin_diseases_extracted/skin_assesment_dataset/Psoriasis/Psoriasis-Guttate-119.jpeg,Psoriasis,3
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/t-eczema-nummular-131.jpg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/aug_0_1616.jpg,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/134325634276.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/Psoriasis/Psoriasis-Guttate-92.jpeg,Psoriasis,3
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_205_55_BA-impetigo (10).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/aug_0_3218.jpg,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/Image_219.jpg,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/Acne_75.jpg,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/Psoriasis/psoriasis-palms-soles-184.jpeg,Psoriasis,3
+/content/skin_diseases_extracted/skin_assesment_dataset/Vitiligo/Image633.jpeg,Vitiligo,8
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_550_96_BA-impetigo (17).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/aug_0_7745.jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/aug_0_5212.jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/Ringworm/tinea-incognito-45.jpeg,Ringworm,5
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/aug_0_9249.jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/aug_0_4420.jpg,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_475_hives-Urticaria-Acute-42.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/angioedema-5.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/aug_0_8877.jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_98_tick-bite-44.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/Ringworm/tinea-scalp-56.jpeg,Ringworm,5
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/IMG-20230529-WA0050.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/aug_0_2559.jpg,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/aug_0_6396.jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/aug_190_molluscum-contagiosum-96.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/Eczema_323 copy.jpg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_480_img820.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_212_scabies-144.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/2_17.jpg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/aug_0_6311.jpg,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/Eczema_211 copy.jpg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_414_scabies-153.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_326_img1411.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_66_hives-Urticaria-Acute-89.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/3626__ProtectWyJQcm90ZWN0Il0_FocusFillWzI5NCwyMjIsIngiLDFd.jpeg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_89_37_BA-impetigo (7).jpeg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/IMG20230807183254.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_270_hives-Urticaria-Acute-13.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/skin_cancer/basal-cell-carcinoma-superficial-42.jpeg,skin_cancer,13
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/acne-excoriated-17.jpeg,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/aug_286_AIDS-12.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_500_BA- cellulitis (29).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/t-eczema-subacute-72.jpg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/normal_bf9c8a3e456402cb150c_jpg.rf.6a0c53a0c88bb5d6f5798c4124cf82ec.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/skin_cancer/ctcl-97.jpeg,skin_cancer,13
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/aug_0_996.jpg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_65_img435.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/Rosacea_50.jpg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_304_hives-Urticaria-Acute-31.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/05atopicFace040306.jpeg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/aug_0_6767.jpg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/normal_f1569312cf82b989077d_jpg.rf.cdb96c1d7d14eae653ef23dfce000d54.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/aug_0_3556.jpg,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_208_cat-scratch-disease-6.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/aug_0_3057.jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/t-eczema-scrotum-3.jpg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_24_pubic-lice-52.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/normal_3bda8303158246844aeb_jpg.rf.5f1d34f72982b3d9ab4f9370e7ae5a93.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/Psoriasis/psoriasis-scalp-65.jpeg,Psoriasis,3
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_523_73_BA-impetigo (3).jpeg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/AIDS-40.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_197_img1433.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_504_scabies-190.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/WhatsApp Image 2024-12-12 at 1.24.19 PM.jpeg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_292_BA- cellulitis (94).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_579_BA- cellulitis (137).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/normal_55638ebccb8d3fca5496_jpg.rf.ce9eb40529ee606fe429df0069213822.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/Rosacea_34.jpg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/Psoriasis/3565__ProtectWyJQcm90ZWN0Il0_FocusFillWzI5NCwyMjIsIngiLDFd.jpeg,Psoriasis,3
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_447_jelly-fish-sting2.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/skin_cancer/203.jpg,skin_cancer,13
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/aug_0_6569.jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/aug_0_8299.jpg,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/05Atopic021011.jpeg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/Psoriasis/Psoriasis-Chronic-Plaque-140.jpeg,Psoriasis,3
+/content/skin_diseases_extracted/skin_assesment_dataset/Vitiligo/Image499.jpeg,Vitiligo,8
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/aug_0_5117.jpg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/aug_0_6627.jpg,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_371_img536.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_531_img536.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/t-eczema-subacute-70.jpg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/aug_153_herpes-type-2-recurrent-22.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/wrinkles61.png,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_17_BA- cellulitis (25).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/Acne_390.jpg,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_458_BA- cellulitis (74).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/normal_d1da7093b92eb2996128_jpg.rf.4dcdc8f1c7166af41bdec87e2325604a.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/Vitiligo/Image32.jpeg,Vitiligo,8
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/ro74_jpg.rf.0f849ed435b2a98ad835f1256daaf9c2.jpg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/skin_cancer/ctcl-83.jpeg,skin_cancer,13
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/05Atopic10064.jpeg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_257_img657.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/Rosacea_156.jpg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_497_BA- cellulitis (148).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/Psoriasis/facial-psoriasis12__ProtectWyJQcm90ZWN0Il0_FocusFillWzI5NCwyMjIsIngiLDFd.jpeg,Psoriasis,3
+/content/skin_diseases_extracted/skin_assesment_dataset/Psoriasis/psoriasis-erythrodermic-14.jpeg,Psoriasis,3
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/360_F_256801673_WXNw73UqDFlx16qVDkNWXu3NXXixaYcx_jpg.rf.6c1e6f920dc8f7b5205d8228fb6c6ecf.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/aug_0_8171.jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_533_img1388.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/Ringworm/tinea-primary-lesion-17.jpeg,Ringworm,5
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/IMG_20230623_143749.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_260_78_BA-impetigo (12).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/t-eczema-nummular-156.jpg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/aug_0_4235.jpg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/aug_0_2352.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_421_img133.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/IMG-20230529-WA0032.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_379_88_BA-impetigo (67).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/skin_cancer/basal-cell-carcinoma-face-43.jpeg,skin_cancer,13
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/aug_0_6477.jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_353_img1423.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/aug_0_394.jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_310_BA- cellulitis (150).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/aug_0_4676.jpg,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/Psoriasis/psoriasis-palms-soles-10.jpeg,Psoriasis,3
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_486_scabies-182.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/skin_cancer/malignant-melanoma-137.jpeg,skin_cancer,13
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/aug_0_5273.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/aug_0_9656.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_420_img67.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/33.jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_38_img123.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/Eczema_385.jpg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/Ringworm/tinped13__ProtectWyJQcm90ZWN0Il0_FocusFillWzI5NCwyMjIsInkiLDM2XQ.jpeg,Ringworm,5
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/aug_168_molluscum-contagiosum-107.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/aug_0_9600.jpg,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/aug_0_6643.jpg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/Vitiligo/Image219.jpeg,Vitiligo,8
+/content/skin_diseases_extracted/skin_assesment_dataset/Ringworm/tinea-versicolor-162.jpeg,Ringworm,5
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/improving-skin-health-male-107_jpg.rf.05fa62cfb16a41c21322d876a77ee8cd.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/aug_0_7484.jpg,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_212_img283.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_456_cholinergic-uriticaria-12.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_87_BA- cellulitis (8).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_504_PUPPP-15.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/Eczema_378 copy.jpg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/aug_0_2723.jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_429_BA- cellulitis (31).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_363_img595.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_377_flea-bites-10.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_164_cat-scratch-disease-3.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_539_35_BA-impetigo (10).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_352_BA- cellulitis (3).jpeg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/6 (2).jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_280_hives-Urticaria-Acute-102.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_320_PUPPP-2.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/Ringworm/tinea-body-197.jpeg,Ringworm,5
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/aug_0_8744.jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_562_21_BA-impetigo (64).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/skin_cancer/basal-cell-carcinoma-superficial-40.jpeg,skin_cancer,13
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_413_3_BA-impetigo (77).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/skin_cancer/basal-cell-carcinoma-ear-10.jpeg,skin_cancer,13
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/t-eczema-subacute-28.jpg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/skin_cancer/basal-cell-carcinoma-superficial-38.jpeg,skin_cancer,13
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/normal_5b465f7e4d39756ca78b_jpg.rf.d2949547412334a0f5ac3edbaaeedec3.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/t-eczema-hand-151.jpg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_244_img1173.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/Ringworm/tinea-hand-dorsum-8.jpeg,Ringworm,5
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/ro94_jpg.rf.c846144851352d426f0b82c490950fbd.jpg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_536_hives-Urticaria-Acute-93.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/acne67.png,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/t-eczema-trunk-generalized-35.jpg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/Rosacea_214.jpg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/aug_0_6923.jpg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/aug_140_genital-warts-9.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_367_img75.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/aug_0_8703.jpg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/Ringworm/tinea-body-126.jpeg,Ringworm,5
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/aug_0_4193.jpg,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/normal_a2acd5c0b261b2aa5cb9_jpg.rf.2150dd632127182a87936e4bf95e7a10.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_411_BA- cellulitis (95).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_348_BA- cellulitis (95).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/normal_803acda430e167112bee_jpg.rf.c064440d2df6698b52ca8fa3eb2032d6.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_307_BA- cellulitis (44).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/0_23.jpg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/Rosacea_40.jpg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_23_img672.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/aug_0_8500.jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/aug_0_9555.jpg,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/he69_JPG.rf.1ed15ad79d10df6ce88581c53a1fa0c1.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/aug_0_369.jpg,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/skin_cancer/basal-cell-carcinoma-scalp-8.jpeg,skin_cancer,13
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_27_16_BA-impetigo (5).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/aug_0_586.jpg,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/Psoriasis/Psoriasis-inversus-6.jpeg,Psoriasis,3
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/aug_0_3375.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/Ringworm/tinea-palm-33.jpeg,Ringworm,5
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_361_Urticaria-Vasculitis-6.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_18_img688.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/aug_0_2583.jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/aug_0_2637.jpg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_545_BA- cellulitis (15).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_383_hives-Urticaria-Acute-89.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/aug_342_AIDS-4.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_552_hives-Urticaria-Acute-29.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_147_fire-ants-112.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_266_BA- cellulitis (132).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/acne150.png,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/he96_jpg.rf.2496984fa1c605f4b5efd1a3933128d4.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/aug_0_3414.jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_9_erythema-annulare-centrifugum-5.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/aug_0_6453.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/aug_0_5658.jpg,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/Psoriasis/psoriasis-pustular-generalized-20.jpeg,Psoriasis,3
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_279_caterpillar-dermatitis-1.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/t-eczema-subacute-46.jpg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/t-eczema-nummular-143.jpg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/Ringworm/tinea-primary-lesion-59.jpeg,Ringworm,5
+/content/skin_diseases_extracted/skin_assesment_dataset/Psoriasis/Psoriasis-Guttate-21.jpeg,Psoriasis,3
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_457_pubic-lice-48.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/Psoriasis/Psoriasis-inversus-32.jpeg,Psoriasis,3
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_525_PUPPP-28.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_155_lyme-disease-23.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/Psoriasis/psoriasis-pustular-generalized-9.jpeg,Psoriasis,3
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/Acne_122.jpg,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_127_biting-insects-37.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_438_img1064.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/Ringworm/tinea-versicolor-101.jpeg,Ringworm,5
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/Eczema_101 copy.jpg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/AtopicIMG001-GP3.jpeg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_540_85_BA-impetigo (74).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/aug_0_6605.jpg,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/skin_cancer/basal-cell-carcinoma-nose-51.jpeg,skin_cancer,13
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/aug_0_872.jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/aug_0_6680.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/Vitiligo/Image416.jpeg,Vitiligo,8
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_207_cutaneous-Larva-Migrans-46.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/aug_0_9251.jpg,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_300_20_BA-impetigo (50).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/Vitiligo/Image618.jpeg,Vitiligo,8
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_135_img263.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/aug_0_5377.jpg,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_258_BA- cellulitis (37).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/aug_0_2092.jpg,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_255_angioedema-7.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_47_scabies-184.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_342_img1327.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/normal_34458a38fc273ea6d641_jpg.rf.c0534c7d8558f8220239e172551c3b02.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/skin_cancer/ctcl-79.jpeg,skin_cancer,13
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/rosacea-39.jpeg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_278_tick-bite-17.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_468_2_BA-impetigo (16).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/acne61.png,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/Vitiligo/Image419.jpeg,Vitiligo,8
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_62_tick-bite-47.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/Ringworm/tinea-foot-plantar-29.jpeg,Ringworm,5
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/Eczema_339 copy.jpg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/aug_0_1620.jpg,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/images-15-_jpg.rf.8c7bdcab9c8e89cf5f6b87511d431778.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/skin_cancer/basal-cell-carcinoma-lesion-97.jpeg,skin_cancer,13
+/content/skin_diseases_extracted/skin_assesment_dataset/Vitiligo/Image50.jpeg,Vitiligo,8
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_38_angioedema-1.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_570_PUPPP-30.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/Rosacea_166.jpg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_546_BA- cellulitis (142).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/Rosacea_162.jpg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_247_img593.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/aug_0_6071.jpg,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/Eczema_21.jpg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/Acne_284.jpg,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_441_img98.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/Psoriasis/Psoriasis-Hand-2.jpeg,Psoriasis,3
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_223_spider-bite-10.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_426_erythema-annulare-centrifugum-7.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/rosacea-22.jpeg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/skin_cancer/basal-cell-carcinoma-superficial-8.jpeg,skin_cancer,13
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_101_img1440.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/skin_cancer/basal-cell-carcinoma-ear-22.jpeg,skin_cancer,13
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/acne8.png,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_381_BA- cellulitis (26).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_112_img629.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/05Atopic042803.jpeg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/acne28.png,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_141_2_BA-impetigo (16).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_297_img1396.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_423_pubic-lice-18.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/skin_cancer/basal-cell-carcinoma-nose-16.jpeg,skin_cancer,13
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_378_hives-Urticaria-Acute-76.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_356_hives-Urticaria-Acute-53.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/aug_0_2450.jpg,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/Psoriasis/psoriasis-palms-soles-136.jpeg,Psoriasis,3
+/content/skin_diseases_extracted/skin_assesment_dataset/Psoriasis/Psoriasis-penis-2.jpeg,Psoriasis,3
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_378_scabies-141.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_146_70_BA-impetigo (51).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/he38_jpg.rf.c243348cbfd5f94d17c30187c7f1011a.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/aug_0_2807.jpg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/IMG_20230612_125957.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/acne106.png,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/t-eczema-subacute-21.jpg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_604_scabies-192.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_29_dermagraphism-16.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/IMG20230610182530.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/aug_0_7042.jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/aug_218_bowenoid-papulosis-7.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/aug_0_5209.jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_57_PUPPP-25.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/Ringworm/tinea-foot-plantar-16.jpeg,Ringworm,5
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/eczema-hand-147.jpeg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_354_scabies-134.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/aug_39_AIDS-21.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/25fe82b3-32bf-4e56-9754-cf578c57aab1.jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_269_49_BA-impetigo (17).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/Vitiligo/being-happy-with-your-flaws-and-imperfections.jpeg,Vitiligo,8
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/0_30.jpg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/148.jpg,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/aug_0_3412.jpg,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/aug_0_5141.jpg,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/aug_132_molluscum-contagiosum-170.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/Rosacea_268.jpg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/normal_5efeb50a08ae5e7d889e_jpg.rf.258d9cef5febf172a37034d6d59d1f62.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_377_spider-bite-4.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/skin_cancer/155.jpg,skin_cancer,13
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/aug_0_171.jpg,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/aug_273_molluscum-contagiosum-124.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_29_img301.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_468_img469.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/acne151.png,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/GettyImages-1179981130-6f81ba3cf28042a99bd00d361b7f59bb_jpg.rf.5c431f826239d3d05a2e4798296891b6.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_449_BA- cellulitis (129).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_100_BA- cellulitis (61).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_31_Urticaria-Vasculitis-6.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/skin_cancer/287.jpg,skin_cancer,13
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_385_BA- cellulitis (123).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/WhatsApp Image 2024-12-12 at 1.24.46 PM.jpeg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/Ringworm/tinea-primary-lesion-32.jpeg,Ringworm,5
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_302_BA- cellulitis (109).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/Vitiligo/Image421.jpeg,Vitiligo,8
+/content/skin_diseases_extracted/skin_assesment_dataset/Ringworm/tinea-primary-lesion-18.jpeg,Ringworm,5
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/aug_0_1697.jpg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/Acne_148.jpg,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/skin_cancer/ctcl-1.jpeg,skin_cancer,13
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/aug_0_2880.jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_429_BA- cellulitis (102).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/normal_97aee90ec49dfccf4b21_jpg.rf.9da5aa6180f7100fa3e30322c44f6278.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/skin_cancer/malignant-melanoma-152.jpeg,skin_cancer,13
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_255_img624.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/Ringworm/tinea-foot-dorsum-25.jpeg,Ringworm,5
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/Rosacea_368.jpg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_13_77_BA-impetigo (47).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/Rosacea_24.jpg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_545_img1173.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_360_img143.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_313_BA- cellulitis (54).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_18_lyme-disease-7.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_133_18_BA-impetigo (82).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/Psoriasis/facial-psoriasis22__ProtectWyJQcm90ZWN0Il0_FocusFillWzI5NCwyMjIsIngiLDFd.jpeg,Psoriasis,3
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/aug_75_genital-warts-28.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/aug_0_7173.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_277_PUPPP-6.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_505_77_BA-impetigo (47).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/acne172.png,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_616_img1398.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/Vitiligo/Image406.jpeg,Vitiligo,8
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_427_25_BA-impetigo (48).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/he94_jpeg.rf.9c6547d0033a4db15f9789e46d02de64.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/Ringworm/tinea-body-11.jpeg,Ringworm,5
+/content/skin_diseases_extracted/skin_assesment_dataset/Ringworm/tinea-primary-lesion-35.jpeg,Ringworm,5
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_42_Urticaria-Vasculitis-7.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/Rosacea_165.jpg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/Rosacea_178.jpg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_184_BA- cellulitis (12).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_37_PUPPP-17.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/0_15.jpg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/Vitiligo/Image679.jpeg,Vitiligo,8
+/content/skin_diseases_extracted/skin_assesment_dataset/Vitiligo/Image240.jpeg,Vitiligo,8
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/wrinkles151.png,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/Ringworm/tinea-foot-webs-82.jpeg,Ringworm,5
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/Rosacea_59.jpg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/photo_1_2023-06-24_12-13-13.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_440_cholinergic-uriticaria-11.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/aug_258_herpes-type-2-recurrent-5.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_123_pubic-lice-11.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/Psoriasis/Psoriasis-infant-5.jpeg,Psoriasis,3
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/05Atopic12060422.jpeg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/ro69_jpg.rf.f92affd49f81108a2a1c23bb11cc92f3.jpg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/acne19.png,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/acne31.png,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/istockphoto-1314362479-612x612_jpg.rf.e617092f7b971f11a41e733d0e723e79.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/aug_0_934.jpg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/aug_189_genital-warts-96.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_360_img222.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/normal_606d1ea4beefb145971f_jpg.rf.27b66c4dc441e9b62f3d558334093529.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/wrinkles139.png,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/aug_0_1752.jpg,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/normal_732ce4b4e1aa283b8fe1_jpg.rf.d5c80f2116fb98dc07594b832132b0e1.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/aug_35_genital-warts-33.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/11_BA-impetigo (77).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/05atopic041105.jpeg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/aug_0_1997.jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/05Atopic10066.jpeg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_580_img702.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/5b4d1a18-8f5f-4964-a749-b7ca4688dbfd.jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_54_hives-Urticaria-Acute-59.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_47_BA- cellulitis (133).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/aug_0_4583.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/aug_0_5083.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_301_img1103.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_578_img672.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_27_pubic-lice-10.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_323_BA- cellulitis (59).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/05atopicDerm032805.jpeg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_238_cutaneous-Larva-Migrans-42.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/aug_0_4481.jpg,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_191_BA- cellulitis (100).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_202_flea-bites-1.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_146_img977.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/Eczema_237 copy.jpg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/wrinkles72.png,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/Ringworm/tinea-face-66.jpeg,Ringworm,5
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/eczema-hand-192.jpeg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_168_BA- cellulitis (3).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/skin_cancer/basal-cell-carcinoma-nose-56.jpeg,skin_cancer,13
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_427_hives-Urticaria-Acute-31.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/rosacea-nose-24.jpeg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_587_img137.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_534_BA- cellulitis (47).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/aug_0_5954.jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/aug_0_717.jpg,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/Vitiligo/Image118.jpeg,Vitiligo,8
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/12363.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/normal_421b5972179298063a4c_jpg.rf.5ebd9934fc30c7c6185903faec8b0b4d.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_173_59_BA-impetigo (6).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_356_75_BA-impetigo (28).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/Eczema_180 copy.jpg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/Vitiligo/Image321.jpeg,Vitiligo,8
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/aug_31_herpes-type-2-primary-55.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_282_88_BA-impetigo (67).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/he43_jpg.rf.eb3ebd8dc8df1d4b2110f0fc9d1bf01a.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/skin_cancer/basal-cell-carcinoma-ear-2.jpeg,skin_cancer,13
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/aug_8_herpes-type-2-recurrent-6.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/Acne_16.jpg,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/Ringworm/tinea-primary-lesion-11.jpeg,Ringworm,5
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_92_img69.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_402_flea-bites-2.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/aug_139_genital-warts-14.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_514_img891.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/Acne_2.jpg,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_222_img290.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_355_44_BA-impetigo (11).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_321_BA- cellulitis (117).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/aug_0_6169.jpg,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_197_BA- cellulitis (81).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/aug_0_6914.jpg,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/wrinkle184.png,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_488_BA- cellulitis (105).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/05Atopic0216.jpeg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_414_0_BA-impetigo (88).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_622_img154.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_570_pubic-lice-33.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_266_PUPPP-1.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/Eczema_179.jpg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/Ringworm/tinea-versicolor-140.jpeg,Ringworm,5
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/t-eczema-hand-170.jpg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/normal_d68e84abbd43cce00a01_jpg.rf.c60712ac354bae085148fbae7989b4c0.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/skin_cancer/malignant-melanoma-17.jpeg,skin_cancer,13
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_360_biting-insects-25.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_409_img346.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/Psoriasis/psoriasis-palms-soles-192.jpeg,Psoriasis,3
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_323_BA- cellulitis (112).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/rosacea-102.jpeg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/Acne_287.jpg,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/t-eczema-subacute-93.jpg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/92d51c3d-40f5-42c4-9721-2af45d3691e0.jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/skin_cancer/basal-cell-carcinoma-ear-18.jpeg,skin_cancer,13
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_56_img1105.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/normal_78931a468807a5e77d78_jpg.rf.e08eed0df698f26a8af10188736dba03.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/Vitiligo/Image423.jpeg,Vitiligo,8
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/Eczema_253 copy.jpg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/Rosacea_348.jpg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/skin_cancer/ctcl-11.jpeg,skin_cancer,13
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/Rosacea_245.jpg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/90_BA-impetigo (45).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_217_img688.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/324rwesfsv4.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_194_hives-Urticaria-Acute-58.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_333_BA- cellulitis (55).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/aug_0_7432.jpg,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/aug_163_molluscum-contagiosum-98.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/aug_0_2979.jpg,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/rosacea-nose-36.jpeg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/aug_0_2852.jpg,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/ro92_jpg.rf.ddeb3f2b820b080b095ba41acfa240a5.jpg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_393_17_BA-impetigo (66).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_238_dermagraphism-35.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/aug_0_6789.jpg,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/normal_9260278322f4457c4213_jpg.rf.003018d069b4ab7176b5dd350f2903a8.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/Ringworm/tinea-body-185.jpeg,Ringworm,5
+/content/skin_diseases_extracted/skin_assesment_dataset/skin_cancer/basal-cell-carcinoma-nose-10.jpeg,skin_cancer,13
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/195.jpg,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/Acne_115.jpg,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/aug_0_6906.jpg,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/Acne_258.jpg,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_291_lyme-disease-4.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/Ringworm/tinea-versicolor-195.jpeg,Ringworm,5
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/Eczema_357 copy.jpg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_408_img1033.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_123_9_BA-impetigo (42).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_250_34_BA-impetigo (40).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/aug_0_5493.jpg,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_59_88_BA-impetigo (67).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_161_img177.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/aug_0_9975.jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_414_img804.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/t-eczema-impetiginized-10.jpg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/Psoriasis/psoriasis-palms-soles-110.jpeg,Psoriasis,3
+/content/skin_diseases_extracted/skin_assesment_dataset/Ringworm/tinea-body-189.jpeg,Ringworm,5
+/content/skin_diseases_extracted/skin_assesment_dataset/Ringworm/tinea-groin-98.jpeg,Ringworm,5
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/79.jpg,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/05AtopicDermHand1.jpeg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/Ringworm/tinea-groin-3.jpeg,Ringworm,5
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/aug_0_5798.jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/Vitiligo/Image378.jpeg,Vitiligo,8
+/content/skin_diseases_extracted/skin_assesment_dataset/Vitiligo/Image173.jpeg,Vitiligo,8
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_508_BA- cellulitis (98).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/t-eczema-trunk-generalized-28.jpg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_77_47_BA-impetigo (25).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/skin_cancer/140.jpg,skin_cancer,13
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_315_img16.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_445_scabies-176.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_151_tick-bite-28.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/skin_cancer/197.jpg,skin_cancer,13
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/normal_7ad95964150236ee3078_jpg.rf.cc4b6ce7ab88cddd212648cc205ea983.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/skin_cancer/malignant-melanoma-115.jpeg,skin_cancer,13
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/normal_6e60a7348cf329355423_jpg.rf.598e323a296467ae3f5f570c5c35cbcc.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/aug_0_97.jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_552_92_BA-impetigo (46).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/aug_0_6943.jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/wrinkle161.png,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/t-eczema-nummular-155.jpg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/skin_cancer/239.jpg,skin_cancer,13
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/aug_0_3134.jpg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/aug_0_4565.jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/Rosacea_106.jpg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/aug_0_9390.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_185_lyme-disease-28.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/0_29.jpg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_295_img649.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_218_06HivesPolycyclic1.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_595_scabies-98.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/Vitiligo/Image582.jpeg,Vitiligo,8
+/content/skin_diseases_extracted/skin_assesment_dataset/Ringworm/tinea-face-47.jpeg,Ringworm,5
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_104_BA- cellulitis (23).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/normal_ad077d0c50e3159b7d4b_jpg.rf.b7c482c4ab5ed84bb694abaf2b42d980.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_342_PUPPP-28.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/92.jpg,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/aug_0_6521.jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/aug_0_1342.jpg,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_175_pressure-urticaria-1.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_338_hives-Urticaria-Acute-90.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/he45_jpg.rf.6acbc42272d7274e2d9e205c74febce6.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_598_53_BA-impetigo (42).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_163_dermagraphism-38.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_363_pubic-lice-3.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/Vitiligo/Image246.jpeg,Vitiligo,8
+/content/skin_diseases_extracted/skin_assesment_dataset/skin_cancer/basal-cell-carcinoma-face-23.jpeg,skin_cancer,13
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/aug_0_4260.jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/Vitiligo/images449.jpeg,Vitiligo,8
+/content/skin_diseases_extracted/skin_assesment_dataset/Ringworm/tinea-body-112.jpeg,Ringworm,5
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/05AtopicHand2.jpeg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_251_img343.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_430_BA- cellulitis (117).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_157_BA- cellulitis (120).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/Rosacea_70.jpg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_575_fire-ants-111.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/Eczema_338 copy.jpg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/aug_18_pearly-penile-papules-12.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/Vitiligo/Image470.jpeg,Vitiligo,8
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_69_18_BA-impetigo (82).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_83_biting-insects-41.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_140_img154.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_155_BA- cellulitis (5).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/images-14-_jpg.rf.192739fce83a5bf79f90d58eeb46e5d0.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/aug_0_8156.jpg,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/Vitiligo/Image442.jpeg,Vitiligo,8
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_269_BA- cellulitis (88).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/Ringworm/tinea-face-67.jpeg,Ringworm,5
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_505_84_BA-impetigo (65).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_38_19_BA-impetigo (4).png,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/skin_cancer/basal-cell-carcinoma-ear-15.jpeg,skin_cancer,13
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/istockphoto-665648670-170667a_jpg.rf.47605cf54c6d5ebabe3fa27a62bbfe55.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/normal_8dcc377bf91c101d929e_jpg.rf.6621bf388dec5d32df8bddde32b16ccf.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/Ringworm/tinea-incognito-33.jpeg,Ringworm,5
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/he22_jpg.rf.03ee91595522277240f85c1784a3885c.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_558_dermagraphism-41.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/he1_jpg.rf.62da5191c63a6e12b04febac31730b03.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/aug_0_4985.jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_561_hives-Urticaria-Acute-8.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/aug_0_1335.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/t-eczema-impetiginized-2.jpg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/aug_131_genital-herpes-simplex-9.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/aug_279_molluscum-contagiosum-36.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_106_angioedema-11.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_235_dermagraphism-8.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/normal_181d36931a1998e8fd0b_jpg.rf.6f99e9d56a0103a68838b4e72bbae807.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_431_img1086.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/Vitiligo/Image644.jpeg,Vitiligo,8
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_44_25_BA-impetigo (48).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/IMG20230610182246.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/Vitiligo/Image68.jpeg,Vitiligo,8
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_285_biting-insects-17.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/aug_0_9035.jpg,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_340_BA- cellulitis (97).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/skin_cancer/basal-cell-carcinoma-scalp-11.jpeg,skin_cancer,13
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/aug_0_2184.jpg,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_483_14_BA-impetigo (5).jpeg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_67_BA- cellulitis (19).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/aug_0_423.jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/6.jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_147_dermagraphism-27.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/aug_0_2106.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/Vitiligo/Image511.jpeg,Vitiligo,8
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_94_img592.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/Rosacea_69.jpg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_397_18_BA-impetigo (82).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/Rosacea_103.jpg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/Psoriasis/Psoriasis-inversus-5.jpeg,Psoriasis,3
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_431_BA- cellulitis (90).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/Psoriasis/Psoriasis-Chronic-Plaque-91.jpeg,Psoriasis,3
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/05Atopic12060426.jpeg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/aug_0_2861.jpg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/skin_cancer/malignant-melanoma-8.jpeg,skin_cancer,13
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_527_14_BA-impetigo (5).jpeg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/skin_cancer/147.jpg,skin_cancer,13
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/aug_0_3434.jpg,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/aug_283_molluscum-contagiosum-92.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/aug_0_9735.jpg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/aug_0_1380.jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/Rosacea_158.jpg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/aug_0_8921.jpg,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/t-eczema-hand-92.jpg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_491_hives-Urticaria-Acute-59.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_517_hives-Urticaria-Acute-96.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/aug_0_660.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/skin_cancer/281.jpg,skin_cancer,13
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/aug_0_6154.jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/Psoriasis/psoriasis-palms-soles-115.jpeg,Psoriasis,3
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_301_flea-bites-4.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/aug_0_7597.jpg,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/skin_cancer/malignant-melanoma-83.jpeg,skin_cancer,13
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/05Atopic0712042.jpeg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/aug_0_4651.jpg,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_566_BA- cellulitis (53).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_206_spider-bite-2.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/aug_0_874.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/acne-pustular-35.jpeg,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_356_hives-Urticaria-Acute-94.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/Acne_393.jpg,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/Vitiligo/Image156.jpeg,Vitiligo,8
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_202_77_BA-impetigo (47).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/acne182.png,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_587_cutaneous-Larva-Migrans-17.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_273_img1393.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/Image_1.jpg,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/normal_e55a35636ddf20e271c7_jpg.rf.7f372261a409eedef0abbaa8e7a6719f.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/normal_0a973116bdfa8386999e_jpg.rf.f948ede9e82433368ae52ed2b2d508a4.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_100_73_BA-impetigo (3).jpeg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/aug_0_9649.jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/aug_0_933.jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_456_BA- cellulitis (31).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/199.jpg,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/aug_0_8207.jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/Acne_263.jpg,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/aug_0_4312.jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_588_tick-bite-30.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/Psoriasis/psoriasis-palms-soles-158.jpeg,Psoriasis,3
+/content/skin_diseases_extracted/skin_assesment_dataset/Vitiligo/Image1.jpeg,Vitiligo,8
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/normal_3c04df403f7e03a75a39_jpg.rf.0e16444a9c3f8a1090d32ac07d833044.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/normal_c00989315b44463ff6f2_jpg.rf.7924c43fdf9aadc94c54fb5419dad5b4.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/Vitiligo/business-man-using-digital-tablet-in-an-office.jpeg,Vitiligo,8
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_366_8_BA-impetigo (27).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/Eczema_104.jpg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_133_hives-Urticaria-Acute-93.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_408_15_BA-impetigo (38).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_306_spider-bite-9.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/t-eczema-nummular-20.jpg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_148_97_BA-impetigo (58).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_120_dermagraphism-9.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_150_BA- cellulitis (98).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/Eczema_85 copy.jpg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/acne33.png,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_49_img748.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_238_img1380.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/Ringworm/tinea-versicolor-138.jpeg,Ringworm,5
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/aug_78_molluscum-contagiosum-124.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/87_BA-impetigo (62).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/aug_0_515.jpg,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/skin_cancer/basal-cell-carcinoma-ear-33.jpeg,skin_cancer,13
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_284_cutaneous-Larva-Migrans-18.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/skin_cancer/malignant-melanoma-21.jpeg,skin_cancer,13
+/content/skin_diseases_extracted/skin_assesment_dataset/Ringworm/tinea-foot-webs-79.jpeg,Ringworm,5
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/eczema-fingertips-55.jpeg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/Vitiligo/Image428.jpeg,Vitiligo,8
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_418_PUPPP-2.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_138_BA- cellulitis (7).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/tai-xuong-6-_jpg.rf.eb31370872f7f66561d7c2a6fdca371e.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/aug_0_1818.jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/Vitiligo/Image81.jpeg,Vitiligo,8
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_438_tick-bite-35.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/aug_0_763.jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/acne24.png,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/aug_107_molluscum-contagiosum-142.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/Rosacea_127.jpg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_389_hives-Urticaria-Acute-30.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/skin_cancer/basal-cell-carcinoma-ear-27.jpeg,skin_cancer,13
+/content/skin_diseases_extracted/skin_assesment_dataset/Vitiligo/Image127.jpeg,Vitiligo,8
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_293_91_BA-impetigo (16).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/Psoriasis/Psoriasis-inversus-26.jpeg,Psoriasis,3
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/he54_jpg.rf.cb2e6e10a1535147d42c80d9522a9e09.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/aug_144_herpes-type-2-recurrent-29.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/skin_cancer/malignant-melanoma-138.jpeg,skin_cancer,13
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/aug_0_7162.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_577_cholinergic-uriticaria-11.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_125_dermagraphism-16.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/he73_jpg.rf.e61a08f72ec0d59b13790ffabe45fc01.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/aug_0_8692.jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/t-eczema-subacute-60.jpg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/Ringworm/tinea-foot-plantar-21.jpeg,Ringworm,5
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/normal_39a5a0a01f958ee678f7_jpg.rf.4c312ae8b53bdeb47205fbcb561199c0.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/aug_0_2767.jpg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_288_tick-bite-52.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/skin_cancer/214.jpg,skin_cancer,13
+/content/skin_diseases_extracted/skin_assesment_dataset/Psoriasis/Psoriasis-Chronic-Plaque-1.jpeg,Psoriasis,3
+/content/skin_diseases_extracted/skin_assesment_dataset/Psoriasis/psoriasis-scalp-82.jpeg,Psoriasis,3
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_551_BA- cellulitis (84).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_9_48_BA-impetigo (17).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_203_29_BA-impetigo (22).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/aug_348_pearly-penile-papules-8.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/07RosaceaMilia0120.jpeg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_580_48_BA-impetigo (17).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_82_BA- cellulitis (129).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_575_hives-Urticaria-Acute-25.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_44_hives-Urticaria-Acute-58.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_147_biting-insects-17.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/aug_188_molluscum-contagiosum-158.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_14_scabies-101.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/0_7.jpg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_401_hives-Urticaria-Acute-24.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/aug_0_9824.jpg,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/Ringworm/tinea-scalp-52.jpeg,Ringworm,5
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/aug_0_459.jpg,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/skin_cancer/ctcl-88.jpeg,skin_cancer,13
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/aug_0_5712.jpg,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_414_BA- cellulitis (149).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_124_hives-Urticaria-Acute-85.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/Psoriasis/3567__ProtectWyJQcm90ZWN0Il0_FocusFillWzI5NCwyMjIsIngiLDFd.jpeg,Psoriasis,3
+/content/skin_diseases_extracted/skin_assesment_dataset/Psoriasis/Psoriasis-inversus-1.jpeg,Psoriasis,3
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_138_37_BA-impetigo (7).jpeg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/skin_cancer/basal-cell-carcinoma-pigmented-9.jpeg,skin_cancer,13
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_104_73_BA-impetigo (3).jpeg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/aug_0_6640.jpg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_6_BA- cellulitis (18).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/aug_113_pearly-penile-papules-12.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_502_38_BA-impetigo (60).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/2_12.jpg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/acne29.png,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_554_img816.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/WhatsApp Image 2024-12-10 at 12.39.12 PM.jpeg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_159_hives-Urticaria-Acute-58.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/aug_0_4397.jpg,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_122_Urticaria-Vasculitis-11.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_543_BA- cellulitis (126).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/Acne_348.jpg,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/IMG-20230529-WA0040.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/3deebf0a-72f9-4fa9-8764-3ac44ada6fd7.jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/19a85cc5-9226-4f8a-841c-1e05bd8340db.jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/Psoriasis/psoriasis-pustular-generalized-57.jpeg,Psoriasis,3
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/aug_0_9946.jpg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_145_30_BA-impetigo (4).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/Vitiligo/Image345.jpeg,Vitiligo,8
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_237_PUPPP-23.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/aug_126_11AnalWarts090801.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_215_PUPPP-15.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/skin_cancer/103.jpg,skin_cancer,13
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/t-eczema-nummular-150.jpg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/aug_0_4853.jpg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_184_img839.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/aug_0_1201.jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/Ringworm/tinea-hand-dorsum-38.jpeg,Ringworm,5
+/content/skin_diseases_extracted/skin_assesment_dataset/Vitiligo/Image472.jpeg,Vitiligo,8
+/content/skin_diseases_extracted/skin_assesment_dataset/Vitiligo/Image477.jpeg,Vitiligo,8
+/content/skin_diseases_extracted/skin_assesment_dataset/Vitiligo/Image591.jpeg,Vitiligo,8
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_289_img377.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/rosacea-33.jpeg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_71_spider-bite-20.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/aug_0_4020.jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/skin_cancer/ctcl-85.jpeg,skin_cancer,13
+/content/skin_diseases_extracted/skin_assesment_dataset/Psoriasis/psoriasis-scalp-50.jpeg,Psoriasis,3
+/content/skin_diseases_extracted/skin_assesment_dataset/Ringworm/tinea-body-198.jpeg,Ringworm,5
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_415_17_BA-impetigo (66).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/Acne_135.jpg,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/he97_jpg.rf.4ad5fa38bce3812b3d8176b5dcae552f.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_330_BA- cellulitis (122).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/Psoriasis/Psoriasis-Guttate-96.jpeg,Psoriasis,3
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_78_img98.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_528_98_BA-impetigo (74).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/Ringworm/13TineaAcute.jpeg,Ringworm,5
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_130_img611.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/normal_ff7170ec56b6897c64f8_jpg.rf.e6b7218a2bfd5e5cd1df75abd4b26b77.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/Psoriasis/Psoriasis-Chronic-Plaque-139.jpeg,Psoriasis,3
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/photo_8_2023-06-24_12-13-13.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/normal_8540cc64d235c2321793_jpg.rf.94371b879ae9a7d9091cdc74731323b7.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/t-eczema-subacute-25.jpg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/aug_0_9287.jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_39_pressure-urticaria-4.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_212_img843.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_51_BA- cellulitis (29).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/Vitiligo/Image691.jpeg,Vitiligo,8
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_516_88_BA-impetigo (67).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_85_58_BA-impetigo (18).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/230.jpg,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_210_73_BA-impetigo (3).jpeg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/ro86_jpg.rf.a6a6e940df1590f340e8b5ab026b7b95.jpg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/skin_cancer/basal-cell-nevus-syndrome-3.jpeg,skin_cancer,13
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/aug_0_8948.jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/aug_0_9647.jpg,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/Vitiligo/Image498.jpeg,Vitiligo,8
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_128_img16.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/81_BA-impetigo (43).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/Psoriasis/Psoriasis-Chronic-Plaque-13.jpeg,Psoriasis,3
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/aug_0_9164.jpg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_14_pubic-lice-40.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/aug_0_5353.jpg,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_562_img1211.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/Psoriasis/Psoriasis-treatment-3.jpeg,Psoriasis,3
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/Eczema_296 copy.jpg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_452_16_BA-impetigo (5).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/acne173.png,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_441_44_BA-impetigo (11).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_211_06HivesPolycyclic1.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/0_20.jpg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/aug_0_1720.jpg,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/Ringworm/tinea-body-161.jpeg,Ringworm,5
+/content/skin_diseases_extracted/skin_assesment_dataset/skin_cancer/basal-cell-carcinoma-aldara-5.jpeg,skin_cancer,13
+/content/skin_diseases_extracted/skin_assesment_dataset/Ringworm/tinea-primary-lesion-2.jpeg,Ringworm,5
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/Eczema_160 copy.jpg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/Ringworm/tinea-foot-plantar-40.jpeg,Ringworm,5
+/content/skin_diseases_extracted/skin_assesment_dataset/Psoriasis/Psoriasis-inversus-12.jpeg,Psoriasis,3
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_443_4_BA-impetigo (34).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/31_BA-impetigo (26).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/skin_cancer/basal-cell-nevus-syndrome-2.jpeg,skin_cancer,13
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/aug_0_4785.jpg,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_554_0_BA-impetigo (88).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/rosacea-nose-43.jpeg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/Vitiligo/Image116.jpeg,Vitiligo,8
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_89_cat-scratch-disease-4.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/Psoriasis/psoriasis-scalp-68.jpeg,Psoriasis,3
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/43a83abc-c8b2-40d0-a838-c77cc10ee76b.jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_59_tick-bite-35.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/Psoriasis/psoriasis-scalp-89.jpeg,Psoriasis,3
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/aug_0_6555.jpg,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/Ringworm/tinea-hand-dorsum-41.jpeg,Ringworm,5
+/content/skin_diseases_extracted/skin_assesment_dataset/Psoriasis/Psoriasis-Chronic-Plaque-168.jpeg,Psoriasis,3
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/aug_0_1306.jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/aug_0_8752.jpg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/Psoriasis/Psoriasis-Chronic-Plaque-159.jpeg,Psoriasis,3
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/3617__ProtectWyJQcm90ZWN0Il0_FocusFillWzI5NCwyMjIsIngiLDE4XQ.jpeg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/aug_0_4392.jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/aug_0_1110.jpg,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/aug_0_5347.jpg,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/aug_104_genital-warts-129.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_335_pressure-urticaria-7.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/aug_0_5024.jpg,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/34_BA-impetigo (40).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/aug_0_6848.jpg,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/Ringworm/tinea-incognito-29.jpeg,Ringworm,5
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/aug_0_7538.jpg,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_528_BA- cellulitis (50).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/aug_93_molluscum-contagiosum-156.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/acne-cystic-50.jpeg,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_300_spider-bite-9.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/eczema-impetiginized-11.jpeg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/05Atopic10065.jpeg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_299_BA- cellulitis (141).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/aug_0_6324.jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/skin_cancer/basal-cell-carcinoma-ear-17.jpeg,skin_cancer,13
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/174.jpg,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_459_hives-Urticaria-Acute-88.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/Vitiligo/Image13.jpeg,Vitiligo,8
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_151_BA- cellulitis (46).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_126_78_BA-impetigo (12).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/aug_0_7475.jpg,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_196_43_BA-impetigo (78).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/aug_226_herpes-type-2-recurrent-13.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/aug_0_2740.jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/aug_0_2768.jpg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/he36_jpg.rf.54de53cf095ac2c78022862e21576017.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/he57_jpg.rf.970a0bf08b417b486c45d39239cda1e5.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/Vitiligo/portrait-of-a-salesman-organizing-products-at-a-decoration-store.jpeg,Vitiligo,8
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_175_BA- cellulitis (94).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/Eczema_283 copy.jpg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/t-eczema-subacute-23.jpg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_34_flea-bites-12.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/ro74_jpg.rf.49af7e0eb6feec3a370f3769a523b542.jpg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/aug_0_2515.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_281_BA- cellulitis (127).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/Eczema_137 copy.jpg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/AIDS-7.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/Ringworm/tinea-versicolor-160.jpeg,Ringworm,5
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_245_img512.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_110_hives-Urticaria-Acute-53.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/Ringworm/tinea-groin-110.jpeg,Ringworm,5
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_185_dermagraphism-28.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/Vitiligo/Image709.jpeg,Vitiligo,8
+/content/skin_diseases_extracted/skin_assesment_dataset/Ringworm/tinea-primary-lesion-53.jpeg,Ringworm,5
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/aug_0_4381.jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/skin_cancer/basal-cell-nevus-syndrome-10.jpeg,skin_cancer,13
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/aug_0_2793.jpg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_489_img109.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_291_tick-bite-12.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/91_BA-impetigo (16).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_251_BA- cellulitis (119).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_57_69_BA-impetigo (54).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_96_hives-Urticaria-Acute-95.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/Vitiligo/Image488.jpeg,Vitiligo,8
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/188.jpg,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/he60_jpg.rf.02847ac94440c4be2f99706cf1439f76.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_116_BA- cellulitis (124).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/Eczema_373 copy.jpg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_117_img386.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/aug_0_8583.jpg,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/aug_0_4575.jpg,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_575_tick-bite-32.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/t-eczema-hand-122.jpg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_225_lyme-disease-8.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/normal_395d1bf0d8df796280dd_jpg.rf.def5b0b622dbc6d2199d6daf20fbb294.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/aug_0_8962.jpg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/Ringworm/tinea-groin-69.jpeg,Ringworm,5
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_606_scabies-17.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/Psoriasis/08PsoriasisOnycholysis.jpeg,Psoriasis,3
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/05atopic031306.jpeg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/Ringworm/tinea-primary-lesion-20.jpeg,Ringworm,5
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/aug_0_3672.jpg,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_93_pressure-urticaria-10.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/Rosacea_238.jpg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_170_54_BA-impetigo (36).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_392_BA- cellulitis (145).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/acne1.png,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/Vitiligo/Image234.jpeg,Vitiligo,8
+/content/skin_diseases_extracted/skin_assesment_dataset/Psoriasis/facial-psoriasis21__ProtectWyJQcm90ZWN0Il0_FocusFillWzI5NCwyMjIsIngiLDFd.jpeg,Psoriasis,3
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/aug_0_9214.jpg,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_229_BA- cellulitis (150).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/Ringworm/tinped22__ProtectWyJQcm90ZWN0Il0_FocusFillWzI5NCwyMjIsIngiLDFd.jpeg,Ringworm,5
+/content/skin_diseases_extracted/skin_assesment_dataset/skin_cancer/malignant-melanoma-171.jpeg,skin_cancer,13
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/Rosacea_196.jpg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/aug_193_gonorrhea-4.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_589_img661.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_68_dermagraphism-14.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_267_angioedema-4.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_306_42_BA-impetigo (2).png,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/skin_cancer/61.jpg,skin_cancer,13
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/he10_jpg.rf.d549a3e5c9933bad58fd224c518c1cbc.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/Vitiligo/Image208.jpeg,Vitiligo,8
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/123123as.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/aug_0_5806.jpg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/Psoriasis/psoriasis-palms-soles-121.jpeg,Psoriasis,3
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_159_scabies-101.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_43_hives-Urticaria-Acute-89.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/aug_35_bowenoid-papulosis-9.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/aug_0_4189.jpg,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/05ATopicAreola.jpeg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_135_BA- cellulitis (31).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_508_86_BA-impetigo (26).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_368_48_BA-impetigo (17).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/aug_0_3316.jpg,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/aug_0_7478.jpg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_589_scabies-16.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/Ringworm/tinea-primary-lesion-29.jpeg,Ringworm,5
+/content/skin_diseases_extracted/skin_assesment_dataset/Vitiligo/Image409.jpeg,Vitiligo,8
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/92_BA-impetigo (46).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_317_spider-bite-25.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_470_hives-Urticaria-Acute-27.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_427_BA- cellulitis (25).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/Ringworm/tinea-groin-91.jpeg,Ringworm,5
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_389_img426.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_391_img470.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/aug_0_1596.jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/aug_0_6515.jpg,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/acne6.png,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/Ringworm/tinea-versicolor-86.jpeg,Ringworm,5
+/content/skin_diseases_extracted/skin_assesment_dataset/Vitiligo/Image181.jpeg,Vitiligo,8
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/normal_cf0d6fdde3c32affaffc_jpg.rf.04e8f587afea1c52f34b44decfc79ee6.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/Ringworm/tincorp6__ProtectWyJQcm90ZWN0Il0_FocusFillWzI5NCwyMjIsIngiLDFd.jpeg,Ringworm,5
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/2_0.jpg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/aug_0_271.jpg,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/ro79_jpg.rf.418236e3e25a7449e3b4b10634e1eec8.jpg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_133_img304.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_339_img177.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/160.jpg,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/Ringworm/tinea-scalp-13.jpeg,Ringworm,5
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/acne177.png,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_6_hives-Urticaria-Acute-56.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/photo_5_2023-06-24_12-13-13.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_1_BA- cellulitis (15).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/aug_197_herpes-type-2-primary-9.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_393_7_BA-impetigo (56).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/aug_0_9504.jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/aug_0_4186.jpg,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/Image_261.jpg,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_364_img381.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/he82_jpg.rf.03d701a2be84aea6babf4e5fbbf80171.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_248_dermagraphism-27.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/aug_0_2780.jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/Psoriasis/Psoriasis-Hand-25.jpeg,Psoriasis,3
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_113_3_BA-impetigo (77).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_478_img1132.jpeg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/IMG20230610181649.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/aug_0_4837.jpg,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_400_myiasis-5.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/aug_0_9094.jpg,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/skin_cancer/basal-cell-carcinoma-ear-31.jpeg,skin_cancer,13
+/content/skin_diseases_extracted/skin_assesment_dataset/Psoriasis/Psoriasis-Hand-42.jpeg,Psoriasis,3
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/Rosacea_318.jpg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_137_hives-Urticaria-Acute-72.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_167_hives-Urticaria-Acute-31.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/Rosacea_173.jpg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_435_hives-Urticaria-Acute-72.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_36_hives-Urticaria-Acute-5.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/wrinkle163.png,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/he68_jpg.rf.3981f070a4bcfa8996f9ae171d3c4c9d.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_441_lyme-disease-24.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_33_biting-insects-27.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/skin_cancer/59.jpg,skin_cancer,13
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/aug_0_5070.jpg,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/skin_cancer/basal-cell-carcinoma-lesion-86.jpeg,skin_cancer,13
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_172_BA- cellulitis (52).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_164_img1312.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_522_dermagraphism-6.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_574_BA- cellulitis (142).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_483_scabies-85.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/64fce697-bf9c-4442-970a-70439c90f9bc.jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/Psoriasis/Psoriasis-nails-20.jpeg,Psoriasis,3
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_380_img67.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_162_BA- cellulitis (89).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/normal_521515e1dbd92c093273_jpg.rf.f1c6c4189bfbbaf596d75b8049d96350.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/aug_0_2057.jpg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/skin_cancer/248.jpg,skin_cancer,13
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_428_hives-Urticaria-Acute-41.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_465_img1127.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_311_32_BA-impetigo (85).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/acne11.png,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/aug_0_1760.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/aug_0_4578.jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/Ringworm/tinea-foot-dorsum-61.jpeg,Ringworm,5
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_408_cutaneous-Larva-Migrans-11.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_304_72_BA-impetigo (85).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/24.jpg,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/3_21.jpg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_244_56_BA-impetigo (3).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/aug_0_9672.jpg,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_321_duck-itch-5.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/aug_294_genital-warts-127.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_311_BA- cellulitis (57).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_71_BA- cellulitis (84).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/Vitiligo/Image570.jpeg,Vitiligo,8
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_362_92_BA-impetigo (46).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/Image_170.jpg,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/aug_0_4123.jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/t-eczema-hand-161.jpg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/aug_323_syphilis-10.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_106_10_BA-impetigo (89).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/aug_184_molluscum-contagiosum-17.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/aug_262_herpes-type-2-recurrent-46.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_12_BA- cellulitis (121).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_473_dermagraphism-23.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_140_angioedema-22.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_553_BA- cellulitis (54).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/aug_0_9752.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/aug_0_91.jpg,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_394_BA- cellulitis (61).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/skin_cancer/melanoma-mimic-1.jpeg,skin_cancer,13
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/aug_198_herpes-type-2-primary-33.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/73.jpg,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_372_BA- cellulitis (11).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_547_img368.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_84_img677.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_538_BA- cellulitis (9).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/Ringworm/tinea-versicolor-149.jpeg,Ringworm,5
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/aug_341_molluscum-contagiosum-149.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/skin_cancer/basal-cell-carcinoma-lesion-61.jpeg,skin_cancer,13
+/content/skin_diseases_extracted/skin_assesment_dataset/Ringworm/tinea-body-177.jpeg,Ringworm,5
+/content/skin_diseases_extracted/skin_assesment_dataset/Ringworm/tinea-face-17.jpeg,Ringworm,5
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/aug_0_5491.jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/Vitiligo/Image64.jpeg,Vitiligo,8
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_153_38_BA-impetigo (60).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/Ringworm/tinea-scalp-34.jpeg,Ringworm,5
+/content/skin_diseases_extracted/skin_assesment_dataset/Vitiligo/Image653.jpeg,Vitiligo,8
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/aug_0_249.jpg,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/Psoriasis/psoriasis-erythrodermic-22.jpeg,Psoriasis,3
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/5f292e0e-5fcb-4ddb-a380-c4834263bc4f.jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/Acne_53.jpg,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/he98_jpg.rf.c8390a88ecd544f6892e6e970fc9e8c0.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/Psoriasis/psoriasis-scalp-74.jpeg,Psoriasis,3
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/aug_0_8944.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_413_hives-Urticaria-Acute-1.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_485_BA- cellulitis (51).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/Ringworm/tinea-primary-lesion-7.jpeg,Ringworm,5
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/acne153.png,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_48_erythema-annulare-centrifugum-9.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/Vitiligo/images109.jpeg,Vitiligo,8
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/IMG-20230529-WA0041.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/Rosacea_394.jpg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_525_img385.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/AIDS-25.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_134_scabies-107.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/normal_7d2066296c3beea3579a_jpg.rf.6c073812d7170836fa385a778bdc9578.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/Ringworm/tinea-scalp-71.jpeg,Ringworm,5
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/Eczema_325 copy.jpg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_373_img1181.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/eczema-foot-27.jpeg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/aug_0_3721.jpg,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/Vitiligo/Image114.jpeg,Vitiligo,8
+/content/skin_diseases_extracted/skin_assesment_dataset/Vitiligo/Image248.jpeg,Vitiligo,8
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_366_erythema-annulare-centrifugum-18.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_485_hives-Urticaria-Acute-25.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/he39_jpg.rf.dd627e672ec9a6cbd0f72871e3e94bc7.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/Vitiligo/Image595.jpeg,Vitiligo,8
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/wrinkles49.png,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_394_caterpillar-dermatitis-9.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_214_cutaneous-Larva-Migrans-17.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_480_dermagraphism-34.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_224_25_BA-impetigo (48).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/acne41.png,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/IMG20230807183652.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/eczema-foot-57.jpeg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/aug_264_syphilis-13.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/Eczema_120.jpg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/aug_0_2938.jpg,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/Ringworm/tinea-groin-24.jpeg,Ringworm,5
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_332_img426.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/skin_cancer/basal-cell-carcinoma-nose-37.jpeg,skin_cancer,13
+/content/skin_diseases_extracted/skin_assesment_dataset/skin_cancer/basal-cell-carcinoma-lid-24.jpeg,skin_cancer,13
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_227_21_BA-impetigo (64).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/he90_jpg.rf.7e919b5169a78fe640a4dd854b03d2b6.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_27_duck-itch-5.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/aug_0_2660.jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/94391980_jpg.rf.85456a1209dd6c2bb96e52093bd57d4c.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_447_BA- cellulitis (21).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_44_BA- cellulitis (108).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/aug_0_4738.jpg,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/Vitiligo/Image648.jpeg,Vitiligo,8
+/content/skin_diseases_extracted/skin_assesment_dataset/Psoriasis/psoriasis-palms-soles-166.jpeg,Psoriasis,3
+/content/skin_diseases_extracted/skin_assesment_dataset/Vitiligo/images21.jpeg,Vitiligo,8
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_560_hives-Urticaria-Acute-103.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_269_erythema-annulare-centrifugum-1.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/Ringworm/tinea-body-150.jpeg,Ringworm,5
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_203_head-lice-1.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_585_pubic-lice-39.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/Rosacea_182.jpg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/3Eczema3-021 copy.jpeg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_97_img928.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/Vitiligo/Image485.jpeg,Vitiligo,8
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_507_hives-Urticaria-Acute-17.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_247_img1434.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_531_24_BA-impetigo (67).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/acne68.png,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/05Atopic.jpeg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/he93_jpg.rf.f76cf9ac640d90f5255077453e2def29.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/3Eczema3-291.jpeg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_163_scabies-134.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/aug_0_3766.jpg,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/63.jpg,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/Rosacea_361.jpg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/aug_0_1252.jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/aug_0_6057.jpg,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/Ringworm/tinea-versicolor-1.jpeg,Ringworm,5
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_128_87_BA-impetigo (62).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_569_cutaneous-Larva-Migrans-46.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/skin_cancer/26.jpg,skin_cancer,13
+/content/skin_diseases_extracted/skin_assesment_dataset/Ringworm/tinea-hand-dorsum-18.jpeg,Ringworm,5
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/Acne_63.jpg,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/aug_0_4945.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_104_dermagraphism-25.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_175_5_BA-impetigo (27).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_89_32_BA-impetigo (85).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_79_77_BA-impetigo (47).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/Psoriasis/Psoriasis-Hand-37.jpeg,Psoriasis,3
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_43_img64.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/aug_0_7464.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/Vitiligo/Image17.jpeg,Vitiligo,8
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_146_8_BA-impetigo (27).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/Ringworm/tinea-versicolor-132.jpeg,Ringworm,5
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/aug_0_3941.jpg,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/acne53.png,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_611_img1224.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_22_Urticaria-Vasculitis-5.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_99_80_BA-impetigo (48).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/aug_0_8399.jpg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/6 (70).jpeg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/aug_0_1886.jpg,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/Eczema_322 copy.jpg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/Vitiligo/Image61.jpeg,Vitiligo,8
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_216_scabies-120.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/aug_20_herpes-type-2-primary-23.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_60_scabies-189.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_202_48_BA-impetigo (17).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_310_scabies-197.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/244.jpg,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_58_img932.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/aug_0_5510.jpg,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/3646__ProtectWyJQcm90ZWN0Il0_FocusFillWzI5NCwyMjIsIngiLDFd.jpeg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/aug_0_3006.jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/Psoriasis/Psoriasis-Guttate-73.jpeg,Psoriasis,3
+/content/skin_diseases_extracted/skin_assesment_dataset/skin_cancer/basal-cell-carcinoma-lesion-112.jpeg,skin_cancer,13
+/content/skin_diseases_extracted/skin_assesment_dataset/skin_cancer/basal-cell-carcinoma-nose-48.jpeg,skin_cancer,13
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/05atopic050806.jpeg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/05atopic0124051.jpeg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/Eczema_252 copy.jpg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/IMG_20230623_143113.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/aug_0_493.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_21_dermagraphism-21.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/Ringworm/tinea-face-51.jpeg,Ringworm,5
+/content/skin_diseases_extracted/skin_assesment_dataset/Psoriasis/08psoriasisIntertrig020606.jpeg,Psoriasis,3
+/content/skin_diseases_extracted/skin_assesment_dataset/Ringworm/tinea-face-55.jpeg,Ringworm,5
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/normal_389351d8800fa5f2ad15_jpg.rf.5d105903d5648589b9f79e7ca1c13732.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/skin_cancer/basal-cell-carcinoma-lesion-80.jpeg,skin_cancer,13
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/Acne_244.jpg,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/skin_cancer/ctcl-55.jpeg,skin_cancer,13
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/Rosacea_291.jpg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/aug_0_6316.jpg,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_99_img816.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/Psoriasis/psoriasis-scalp-103.jpeg,Psoriasis,3
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/aug_0_4415.jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/aug_0_3175.jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/Vitiligo/Image429.jpeg,Vitiligo,8
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_120_72_BA-impetigo (85).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/05atopicDerm040405ok1.jpeg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/aug_0_5729.jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_253_head-lice-5.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/Acne_175.jpg,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/aug_0_9361.jpg,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_565_BA- cellulitis (55).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/aug_108_herpes-type-2-primary-29.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/acne17.png,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/Rosacea_5.jpg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_142_Coral-Poisoning-1.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/aug_0_5877.jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_219_12_BA-impetigo (89).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/t-eczema-subacute-78.jpg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/skin_cancer/basal-cell-carcinoma-lesion-137.jpeg,skin_cancer,13
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_46_33_BA-impetigo (53).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/aug_0_9806.jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/Ringworm/tinea-foot-plantar-45.jpeg,Ringworm,5
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/t-eczema-subacute-58.jpg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/aug_0_2478.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/normal_a35951605968efd4d71f_jpg.rf.f73b8bfb5c5acf6816d781814c44e006.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/skin_cancer/malignant-melanoma-102.jpeg,skin_cancer,13
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/aug_0_7061.jpg,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/rosacea-67.jpeg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/Vitiligo/images454.jpeg,Vitiligo,8
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/Rosacea_120.jpg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/aug_0_573.jpg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/he85_png.rf.6481e856bff956734feeeaa19b38f3f4.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_555_BA- cellulitis (152).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_50_PUPPP-29.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/dbe6c84b-81f9-4e7d-9a6a-c2c654a092e1.jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_536_img108.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/wrinkle183.png,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/aug_0_9307.jpg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/Psoriasis/psoriasis-scalp-15.jpeg,Psoriasis,3
+/content/skin_diseases_extracted/skin_assesment_dataset/Vitiligo/images154.jpeg,Vitiligo,8
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_450_pubic-lice-12.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_360_tick-bite-44.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/skin_cancer/180.jpg,skin_cancer,13
+/content/skin_diseases_extracted/skin_assesment_dataset/Vitiligo/Image331.jpeg,Vitiligo,8
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/aug_0_784.jpg,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_503_BA- cellulitis (72).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/tai-xuong_jpg.rf.bc8b5e82ebfba34a7b705f520a83b9f0.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_364_fire-ants-114.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_185_BA- cellulitis (126).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_543_dermatitis-swimming-2.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_261_img199.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/Psoriasis/Psoriasis-Chronic-Plaque-133.jpeg,Psoriasis,3
+/content/skin_diseases_extracted/skin_assesment_dataset/Ringworm/tinea-body-193.jpeg,Ringworm,5
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/Acne_183.jpg,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/aug_0_2215.jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/97eeed53-d813-4f64-863e-229b88975281.jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_79_img643.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/Ringworm/tinea-foot-dorsum-2.jpeg,Ringworm,5
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/IMG-20230529-WA0042.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_162_BA- cellulitis (151).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_512_angioedema-14.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/61_BA-impetigo (53).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/41.jpg,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/Vitiligo/Image133.jpeg,Vitiligo,8
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_482_BA- cellulitis (4).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/aug_0_7074.jpg,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/Ringworm/tinea-versicolor-82.jpeg,Ringworm,5
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_498_img111.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_257_hives-Urticaria-Acute-31.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_134_15_BA-impetigo (38).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_379_img218.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/Ringworm/tinea-foot-dorsum-31.jpeg,Ringworm,5
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/he53_jpg.rf.74254dc1a7441798d1e44ec2df834105.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/normal_675200f61b7286c00d58_jpg.rf.18c634960d620e5ef7bae6fe3c47f130.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/aug_0_7326.jpg,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_202_hives-Urticaria-Acute-24.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/Ringworm/tinea-face-60.jpeg,Ringworm,5
+/content/skin_diseases_extracted/skin_assesment_dataset/Psoriasis/Psoriasis-penis-23.jpeg,Psoriasis,3
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/Rosacea_55.jpg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_316_BA- cellulitis (1).jpeg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_598_Coral-Poisoning-1.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/Ringworm/tinea-incognito-46.jpeg,Ringworm,5
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/aug_0_7309.jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/skin_cancer/ctcl-4.jpeg,skin_cancer,13
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_596_biting-insects-25.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/Vitiligo/Image161.jpeg,Vitiligo,8
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/IMG20230807183444.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_198_BA- cellulitis (155).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/Acne_36.jpg,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/05atopic0123067.jpeg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/Psoriasis/Psoriasis-Guttate-52.jpeg,Psoriasis,3
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_132_tick-bite-26.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/skin_cancer/basal-cell-carcinoma-lip-14.jpeg,skin_cancer,13
+/content/skin_diseases_extracted/skin_assesment_dataset/Ringworm/tinea-foot-plantar-33.jpeg,Ringworm,5
+/content/skin_diseases_extracted/skin_assesment_dataset/Vitiligo/Image254.jpeg,Vitiligo,8
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_451_dermagraphism-10.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/skin_cancer/basal-cell-carcinoma-face-19.jpeg,skin_cancer,13
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/he41_jpg.rf.21f27c9c3df84a8da30eccbaad28c504.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/he52_JPG.rf.15dc5cb6e21c282e4bc4a533a6c5405d.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/he61_jpg.rf.0cb776128dfb28bb59212089abcac81a.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_563_rocky-mountain-spotted-fever-3.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/aug_102_molluscum-contagiosum-107.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/07RosaceaOK082806.jpeg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/rosacea-nose-6.jpeg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/aug_0_9680.jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_36_BA- cellulitis (89).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_389_7_BA-impetigo (56).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/aug_0_6613.jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_556_scabies-131.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/Psoriasis/scalp-psoriasis-0001__ProtectWyJQcm90ZWN0Il0_FocusFillWzI5NCwyMjIsIngiLDFd.jpeg,Psoriasis,3
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/220.jpg,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_382_BA- cellulitis (55).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/aug_0_55.jpg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/aug_257_herpes-type-2-primary-12.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_87_cutaneous-Larva-Migrans-33.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_114_img355.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_93_scabies-150.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/Psoriasis/08PsoriasisOnycholysis2.jpeg,Psoriasis,3
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_89_BA- cellulitis (95).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_527_cutaneous-Larva-Migrans-15.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_441_BA- cellulitis (100).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/cellulitis/aug_206_BA- cellulitis (4).jpg,cellulitis,10
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_198_myiasis-13.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/Psoriasis/Psoriasis-penis-3.jpeg,Psoriasis,3
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/aug_0_2836.jpg,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/Acne_280.jpg,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/Psoriasis/psoriasis-palms-soles-147.jpeg,Psoriasis,3
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/2.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/aug_147_herpes-type-2-recurrent-21.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/Psoriasis/psoriasis-scalp-66.jpeg,Psoriasis,3
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/aug_0_6828.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/Eczema_233 copy.jpg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/Psoriasis/psoriasis-scalp-34.jpeg,Psoriasis,3
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/he37_JPG.rf.01df0798c693283fb16407a721002130.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/aug_0_4416.jpg,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_47_hives-Urticaria-Acute-50.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/aug_0_2256.jpg,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/normal_2d80ca42638dddb59de3_jpg.rf.833212d09142458e458a87df3824c8f3.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/Psoriasis/Psoriasis-Guttate-123.jpeg,Psoriasis,3
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/acne-cystic-1.jpeg,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/3607__ProtectWyJQcm90ZWN0Il0_FocusFillWzI5NCwyMjIsInkiLDM2XQ.jpeg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/skin_cancer/basal-cell-carcinoma-pigmented-61.jpeg,skin_cancer,13
+/content/skin_diseases_extracted/skin_assesment_dataset/Ringworm/tinea-groin-101.jpeg,Ringworm,5
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/t-eczema-lids-3.jpg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/normal_81442529fa408ff3c7f8_jpg.rf.42b31a2890f97ef5e993cef8923051d1.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_152_scabies-151.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_315_img1101.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/Psoriasis/facial-psoriasis10__ProtectWyJQcm90ZWN0Il0_FocusFillWzI5NCwyMjIsIngiLDFd.jpeg,Psoriasis,3
+/content/skin_diseases_extracted/skin_assesment_dataset/Scabies/aug_31_duck-itch-11.jpg,Scabies,7
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/eczema-hand-136.jpeg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/skin_cancer/basal-cell-carcinoma-face-1.jpeg,skin_cancer,13
+/content/skin_diseases_extracted/skin_assesment_dataset/Rashes/aug_74_img564.jpg,Rashes,4
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/aug_0_5103.jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/ro83_jpg.rf.3720547d7e0e3dd558d3f8951006aee2.jpg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/normal/normal_e7b37af41e8e9a5aeb56_jpg.rf.48ff48d71222da81a94e937ca800d398.jpg,normal,12
+/content/skin_diseases_extracted/skin_assesment_dataset/Herpes/aug_209_warts-mouth-7.jpg,Herpes,1
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/aug_0_578.jpg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/skin_cancer/basal-cell-carcinoma-aldara-4.jpeg,skin_cancer,13
+/content/skin_diseases_extracted/skin_assesment_dataset/Ringworm/tinea-palm-2.jpeg,Ringworm,5
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/Rosacea_308.jpg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/Psoriasis/Psoriasis-Cellulitis-3.jpeg,Psoriasis,3
+/content/skin_diseases_extracted/skin_assesment_dataset/urticaria_hives/aug_466_hives-Urticaria-Acute-97.jpg,urticaria_hives,14
+/content/skin_diseases_extracted/skin_assesment_dataset/Vitiligo/Image320.jpeg,Vitiligo,8
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/Acne_178.jpg,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/Eczema_46 copy.jpg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/94.jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/Psoriasis/Psoriasis-penis-10.jpeg,Psoriasis,3
+/content/skin_diseases_extracted/skin_assesment_dataset/Ringworm/tinea-versicolor-167.jpeg,Ringworm,5
+/content/skin_diseases_extracted/skin_assesment_dataset/Vitiligo/Image597.jpeg,Vitiligo,8
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/177.jpg,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/t-eczema-nummular-185.jpg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/aug_0_9589.jpg,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/Rosacea/Rosacea_350.jpg,Rosacea,6
+/content/skin_diseases_extracted/skin_assesment_dataset/acne/acne180.png,acne,9
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/aug_0_1741.jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/Psoriasis/Psoriasis-Guttate-46.jpeg,Psoriasis,3
+/content/skin_diseases_extracted/skin_assesment_dataset/wrinkle/214.jpg,wrinkle,15
+/content/skin_diseases_extracted/skin_assesment_dataset/Impetigo/aug_591_13_BA-impetigo (2).jpg,Impetigo,2
+/content/skin_diseases_extracted/skin_assesment_dataset/skin_cancer/105.jpg,skin_cancer,13
+/content/skin_diseases_extracted/skin_assesment_dataset/Ringworm/tinea-body-173.jpeg,Ringworm,5
+/content/skin_diseases_extracted/skin_assesment_dataset/skin_cancer/233.jpg,skin_cancer,13
+/content/skin_diseases_extracted/skin_assesment_dataset/Eczema/t-eczema-subacute-43.jpg,Eczema,0
+/content/skin_diseases_extracted/skin_assesment_dataset/dark_spots or Hyperpigmentation/aug_0_1949.jpg,dark_spots or Hyperpigmentation,11
+/content/skin_diseases_extracted/skin_assesment_dataset/skin_cancer/basal-cell-carcinoma-lid-33.jpeg,skin_cancer,13

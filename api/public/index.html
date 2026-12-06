@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Skin Condition Classifier</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Skin Condition Classifier</h1>
+      <p class="sub">Upload a photo of the affected skin. The model ranks 16 possible conditions.</p>
+    </header>
+
+    <section class="card">
+      <label id="drop" class="drop" for="file" tabindex="0">
+        <img id="preview" alt="" hidden>
+        <span id="dropText">
+          <strong>Choose a photo</strong> or drag it here<br>
+          <small>JPG, PNG or WebP up to 8 MB. You can also paste an image.</small>
+        </span>
+      </label>
+      <input id="file" type="file" accept="image/*" hidden>
+
+      <div class="row">
+        <label class="field">
+          <span>Model</span>
+          <select id="model"><option value="">Default</option></select>
+        </label>
+        <label class="field" id="keyField">
+          <span>API key</span>
+          <input id="apiKey" type="password" placeholder="Only if the server needs one" autocomplete="off">
+        </label>
+      </div>
+
+      <button id="go" type="button" disabled>Analyse image</button>
+      <p id="status" role="status"></p>
+    </section>
+
+    <section id="result" class="card" hidden>
+      <p class="label">Most likely</p>
+      <h2 id="topLabel"></h2>
+      <p id="topProb" class="prob"></p>
+      <ol id="bars"></ol>
+      <p id="meta" class="meta"></p>
+    </section>
+
+    <p class="disclaimer">
+      This is a research prototype, not a medical diagnosis. See a dermatologist about any skin concern,
+      and especially about a mole or spot that is changing.
+    </p>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

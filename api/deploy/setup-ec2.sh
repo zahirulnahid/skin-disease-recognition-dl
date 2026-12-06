@@ -1,0 +1,134 @@
+#!/usr/bin/env bash
+# One-shot setup for an AWS free-tier EC2 instance. No Docker.
+# Works on: Amazon Linux 2023 (default AMI) and Ubuntu 22.04 / 24.04 — x86_64 or arm64 (t2/t3/t4g.micro).
+#
+#   git clone <your-repo-url> skin-cancer && cd skin-cancer/api && bash deploy/setup-ec2.sh
+#
+# Safe to re-run after `git pull` - updates deps and restarts the service.
+set -euo pipefail
+
+APP_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+APP_USER="$(whoami)"
+SERVICE=skin-api
+NODE_MAJOR=22
+
+say() { echo -e "\n==> $*"; }
+
+if ! ls "$APP_DIR"/models/*.onnx >/dev/null 2>&1; then
+  echo "ERROR: no .onnx files in $APP_DIR/models - convert on your PC (convert/convert_to_onnx.py) and commit them."
+  exit 1
+fi
+
+# --- detect distro ------------------------------------------------------------------------
+if command -v dnf >/dev/null; then PM=dnf; elif command -v apt-get >/dev/null; then PM=apt; else
+  echo "Unsupported OS (need dnf or apt)"; exit 1; fi
+say "App: $APP_DIR  user: $APP_USER  package manager: $PM"
+
+# --- 1. swap (1 GB RAM instances need headroom for npm + model load) ----------------------
+if ! swapon --show 2>/dev/null | grep -q /swapfile; then
+  say "Creating 1 GB swap"
+  sudo dd if=/dev/zero of=/swapfile bs=1M count=1024 status=none
+  sudo chmod 600 /swapfile && sudo mkswap /swapfile >/dev/null && sudo swapon /swapfile
+  grep -q '^/swapfile' /etc/fstab || echo '/swapfile none swap sw 0 0' | sudo tee -a /etc/fstab >/dev/null
+fi
+
+# --- 2. Node.js + nginx -------------------------------------------------------------------
+if ! command -v node >/dev/null || [ "$(node -p 'process.versions.node.split(".")[0]')" -lt "$NODE_MAJOR" ]; then
+  say "Installing Node.js $NODE_MAJOR"
+  if [ "$PM" = dnf ]; then
+    curl -fsSL "https://rpm.nodesource.com/setup_${NODE_MAJOR}.x" | sudo bash -
+    sudo dnf install -y nodejs
+  else
+    curl -fsSL "https://deb.nodesource.com/setup_${NODE_MAJOR}.x" | sudo -E bash -
+    sudo apt-get install -y nodejs
+  fi
+fi
+if ! command -v nginx >/dev/null; then
+  say "Installing nginx"
+  if [ "$PM" = dnf ]; then sudo dnf install -y nginx; else sudo apt-get update -y && sudo apt-get install -y nginx; fi
+fi
+
+# --- 3. app deps (production only) --------------------------------------------------------
+say "Installing npm dependencies"
+cd "$APP_DIR"
+npm ci --omit=dev --no-audit --no-fund
+
+if [ ! -f .env ]; then
+  cp .env.example .env
+  KEY="$(openssl rand -hex 24)"
+  sed -i "s/^API_KEY=.*/API_KEY=${KEY}/" .env
+  say "Created .env with a random API_KEY"
+fi
+PORT="$(grep -E '^PORT=' .env | cut -d= -f2)"; PORT="${PORT:-3000}"
+
+# --- 4. systemd service -------------------------------------------------------------------
+say "Installing systemd service '$SERVICE'"
+sudo tee /etc/systemd/system/${SERVICE}.service >/dev/null <<EOF
+[Unit]
+Description=Skin disease classification API
+After=network.target
+
+[Service]
+Type=simple
+User=${APP_USER}
+WorkingDirectory=${APP_DIR}
+ExecStart=$(command -v node) src/server.js
+Restart=always
+RestartSec=5
+Environment=NODE_ENV=production
+EnvironmentFile=${APP_DIR}/.env
+MemoryMax=800M
+
+[Install]
+WantedBy=multi-user.target
+EOF
+sudo systemctl daemon-reload
+sudo systemctl enable ${SERVICE} >/dev/null 2>&1
+sudo systemctl restart ${SERVICE}
+
+# --- 5. nginx on :80 -> node --------------------------------------------------------------
+say "Configuring nginx"
+NGINX_CONF=/etc/nginx/conf.d/${SERVICE}.conf
+sudo rm -f /etc/nginx/sites-enabled/default   # Ubuntu default site
+sudo tee "$NGINX_CONF" >/dev/null <<EOF
+server {
+    listen 80 default_server;
+    listen [::]:80 default_server;
+    server_name _;
+    client_max_body_size 10m;
+
+    location / {
+        proxy_pass http://127.0.0.1:${PORT};
+        proxy_http_version 1.1;
+        proxy_set_header Host \$host;
+        proxy_set_header X-Real-IP \$remote_addr;
+        proxy_set_header X-Forwarded-For \$proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto \$scheme;
+        proxy_read_timeout 60s;
+    }
+}
+EOF
+# Amazon Linux's stock nginx.conf also has a default_server on :80 - drop that flag there.
+if grep -q 'listen.*80 default_server' /etc/nginx/nginx.conf 2>/dev/null; then
+  sudo sed -i 's/listen\(.*\)80 default_server;/listen\180;/' /etc/nginx/nginx.conf
+fi
+sudo nginx -t
+sudo systemctl enable nginx >/dev/null 2>&1
+sudo systemctl restart nginx
+
+# --- 6. health check ----------------------------------------------------------------------
+say "Waiting for API to load the model"
+for _ in $(seq 1 60); do
+  if curl -fsS "http://127.0.0.1/health" >/dev/null 2>&1; then
+    curl -fsS "http://127.0.0.1/health"; echo
+    TOKEN="$(curl -fsS -m 2 -X PUT http://169.254.169.254/latest/api/token -H 'X-aws-ec2-metadata-token-ttl-seconds: 60' || true)"
+    IP="$(curl -fsS -m 2 -H "X-aws-ec2-metadata-token: $TOKEN" http://169.254.169.254/latest/meta-data/public-ipv4 || echo '<EC2_PUBLIC_IP>')"
+    say "Done.  http://${IP}/health"
+    echo "    API key : $(grep -E '^API_KEY=' .env | cut -d= -f2)"
+    echo "    Logs    : sudo journalctl -u ${SERVICE} -f"
+    exit 0
+  fi
+  sleep 2
+done
+echo "API did not become healthy. Check: sudo journalctl -u ${SERVICE} -n 50"
+exit 1

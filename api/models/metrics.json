@@ -1,0 +1,9 @@
+{
+  "DenseNet121": {
+    "test_accuracy": 0.8953125,
+    "macro_precision": 0.8960620740372405,
+    "macro_recall": 0.8953125,
+    "macro_f1": 0.8948473393423282,
+    "test_set": "balanced (80 images/class, 1280 total)"
+  }
+}
