@@ -127,7 +127,9 @@ Per-class reports, confusion matrices and training curves are in [`training/resu
 │   ├── keras_models/             original Keras checkpoints (*.keras). NOT in the repo, see note below
 │   ├── data_splits/              train / validation / test split CSVs, class_names.json
 │   └── results/<Model>/          classification report, confusion matrix, training curves
-├── docs/screenshots/             web app screenshots used in this README
+├── docs/
+│   ├── aws-free-tier-guide.md    step-by-step AWS free-tier deployment guide
+│   └── screenshots/              web app screenshots used in this README
 └── samples/                      example image for testing
 ```
 
@@ -376,6 +378,11 @@ Then set `MODELS=DenseNet121,ResNet50` in `api/.env` and restart. The web UI wil
 *Ensemble* option.
 
 ## Optional: deploy to AWS (free tier)
+> 📘 **New to AWS?** Follow the full click-by-click guide, which covers the free tier, a spending alert,
+> launching, connecting, updating and cleanup: **[docs/aws-free-tier-guide.md](docs/aws-free-tier-guide.md)**
+
+Quick version:
+
 1. Launch an EC2 instance: **Amazon Linux 2023** or **Ubuntu 24.04**, type **t3.micro** (free-tier eligible).
 2. Security group: allow **SSH (22)** from your IP and **HTTP (80)** from anywhere.
 3. SSH in and run:
