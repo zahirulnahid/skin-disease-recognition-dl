@@ -79,8 +79,9 @@
     <ul>
       <li>The Keras model is converted to <strong>ONNX</strong> and runs in Node.js with ONNX Runtime: about 30 ms per photo on a CPU.</li>
       <li>Photos are processed in memory and never saved. The image resize reproduces TensorFlow's, so results match the original model.</li>
-      <li>The blog, contact form and staff accounts with role-based access control use <strong>MySQL on Amazon RDS</strong>.</li>
-      <li>Everything runs on the <strong>AWS free tier</strong>: one EC2 t3.micro server and one RDS db.t4g.micro database.</li>
+      <li>The blog, contact form and staff accounts with role-based access control use a <strong>MySQL</strong> database
+        (MariaDB on the same server; Amazon RDS is supported too).</li>
+      <li>Everything runs on the <strong>AWS free tier</strong>: one EC2 t3.micro server, at no cost.</li>
     </ul>
 
     <p class="notice">This is a student research prototype, not a medical device. It can be wrong and it cannot

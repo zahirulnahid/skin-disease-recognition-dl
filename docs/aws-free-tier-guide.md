@@ -157,6 +157,14 @@ Anyone with the link can use the classifier; it is rate-limited to 30 prediction
 ---
 
 ## 7b. Add the database (AWS RDS)
+
+> **Free and quickest option: MySQL on the same server.** Instead of RDS you can run MariaDB (MySQL-compatible) on
+> the EC2 instance itself. It costs nothing extra, is reachable only from the server, and takes about 2 minutes:
+> ```bash
+> cd ~/app/api && bash deploy/setup-local-mysql.sh
+> ```
+> It prints the staff login when it finishes. Back up with `sudo mysqldump skin_app > ~/skin_app-backup.sql`.
+> Use RDS below if you want a managed database with automatic backups.
 The blog, contact form and staff login store their data in MySQL. On AWS we use **Amazon RDS**, a managed MySQL
 database that AWS backs up and patches for you.
 

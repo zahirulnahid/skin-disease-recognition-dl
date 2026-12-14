@@ -569,10 +569,13 @@ Quick version:
    `systemd` service behind a web server on port 80. If **Apache** (`httpd`) is already installed it is reused as the
    reverse proxy; otherwise nginx is installed. The classifier is public (no API key) unless you set `API_KEY`.
    It prints the public URL when it finishes.
-4. Create an **RDS for MySQL** database (Free tier template, Single-AZ, `db.t4g.micro`, 20 GiB, *Connect to an EC2
-   compute resource* = your instance). Put its endpoint and master password in `~/app/api/.env` (`DB_HOST`,
-   `DB_USER`, `DB_PASSWORD`, `DB_SSL=true`) and run `sudo systemctl restart skin-api`.
-   See [guide step 7b](docs/aws-free-tier-guide.md#7b-add-the-database-aws-rds).
+4. Database, either way:
+   - **Free and quickest:** MySQL (MariaDB) on the same server: `bash deploy/setup-local-mysql.sh`.
+     It prints the staff login when it finishes.
+   - **Or** create an **RDS for MySQL** database (Free tier template, Single-AZ, `db.t4g.micro`, 20 GiB, *Connect to an EC2
+     compute resource* = your instance). Put its endpoint and master password in `~/app/api/.env` (`DB_HOST`,
+     `DB_USER`, `DB_PASSWORD`, `DB_SSL=true`) and run `sudo systemctl restart skin-api`.
+     See [guide step 7b](docs/aws-free-tier-guide.md#7b-add-the-database-aws-rds).
 
 ## Troubleshooting
 | Problem | Fix |
