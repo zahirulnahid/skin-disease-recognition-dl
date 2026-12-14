@@ -59,7 +59,7 @@ fi
 # --- 3. app deps (production only) --------------------------------------------------------
 say "Installing npm dependencies"
 cd "$APP_DIR"
-npm ci --omit=dev --no-audit --no-fund
+ONNXRUNTIME_NODE_INSTALL=skip npm ci --omit=dev --no-audit --no-fund   # CPU only, no CUDA download
 
 if [ ! -f .env ]; then
   cp .env.example .env
