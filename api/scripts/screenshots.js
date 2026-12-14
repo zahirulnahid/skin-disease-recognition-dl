@@ -40,7 +40,12 @@ async function analyse(page) {
   if (!fs.existsSync(IMAGE)) throw new Error(`Image not found: ${IMAGE}`);
   fs.mkdirSync(OUT, { recursive: true });
 
-  const browser = await puppeteer.launch({ executablePath, headless: true });
+  // Chrome otherwise tries https first, which fails on a plain-http server such as http://<EC2-IP>/
+  const browser = await puppeteer.launch({
+    executablePath,
+    headless: true,
+    args: ['--disable-features=HttpsUpgrades,HttpsFirstBalancedModeAutoEnable,HttpsFirstModeV2ForTypicallySecureUsers'],
+  });
   const page = await browser.newPage();
 
   // Desktop, light theme

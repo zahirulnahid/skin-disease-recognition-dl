@@ -25,7 +25,16 @@ const DEFAULT_MODEL = process.env.DEFAULT_MODEL || MODELS[0];
 
 const app = express();
 app.set('trust proxy', 1); // behind nginx
-app.use(helmet());
+// On plain http (e.g. http://<EC2-IP>/) the CSP rule "upgrade-insecure-requests" would make browsers load
+// the CSS and JS over https, which does not exist there, so the page breaks. Only send it, and HSTS,
+// when the site is served over HTTPS (COOKIE_SECURE=true).
+const ON_HTTPS = process.env.COOKIE_SECURE === 'true';
+app.use(
+  helmet({
+    contentSecurityPolicy: { directives: { upgradeInsecureRequests: ON_HTTPS ? [] : null } },
+    strictTransportSecurity: ON_HTTPS,
+  })
+);
 app.use(cors({ origin: process.env.CORS_ORIGIN ? process.env.CORS_ORIGIN.split(',') : '*' }));
 app.set('etag', false); // API responses carry no ETag, so browsers never serve stale login state (304)
 app.use(express.json({ limit: '200kb' }));
