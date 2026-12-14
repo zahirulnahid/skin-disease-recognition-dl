@@ -17,7 +17,7 @@
 
   async function loadModels() {
     try {
-      const res = await fetch('api/models', { headers: headers() });
+      const res = await fetch('/api/models', { headers: headers() });
       if (res.status === 401) { setStatus('Enter the API key to continue.', true); return; }
       const data = await res.json();
       modelSel.innerHTML = '';
@@ -65,7 +65,7 @@
     const params = new URLSearchParams({ top: '5' });
     if (modelSel.value) params.set('model', modelSel.value);
     try {
-      const res = await fetch(`api/predict?${params}`, { method: 'POST', headers: headers(), body });
+      const res = await fetch(`/api/predict?${params}`, { method: 'POST', headers: headers(), body });
       const data = await res.json().catch(() => ({}));
       if (!res.ok) throw new Error(data.error || `Request failed (${res.status})`);
       render(data);

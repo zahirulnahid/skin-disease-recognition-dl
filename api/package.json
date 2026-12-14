@@ -10,15 +10,18 @@
   "scripts": {
     "start": "node src/server.js",
     "dev": "node --watch src/server.js",
-    "screenshots": "node scripts/screenshots.js"
+    "screenshots": "node scripts/screenshots.js",
+    "reset-admin": "node scripts/reset-admin.js"
   },
   "dependencies": {
+    "aws-ssl-profiles": "^1.1.2",
     "cors": "^2.8.5",
     "dotenv": "^16.4.5",
     "express": "^4.21.2",
     "express-rate-limit": "^7.5.0",
     "helmet": "^8.0.0",
     "multer": "^2.0.1",
+    "mysql2": "^3.26.6",
     "onnxruntime-node": "^1.20.1",
     "sharp": "^0.35.5"
   },

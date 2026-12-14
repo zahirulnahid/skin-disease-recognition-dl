@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Staff area · Skin Condition Classifier</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header id="site-header"></header>
+
+  <!-- Login -->
+  <main id="login" hidden>
+    <h1>Staff login</h1>
+    <p class="sub">For team members who manage the blog and messages.</p>
+    <form id="loginForm" class="card">
+      <label class="field">Email
+        <input name="email" type="email" required autocomplete="username">
+      </label>
+      <label class="field">Password
+        <input name="password" type="password" required autocomplete="current-password">
+      </label>
+      <button type="submit">Log in</button>
+      <p id="loginStatus" class="status" role="status"></p>
+    </form>
+  </main>
+
+  <!-- Dashboard -->
+  <main id="dash" class="admin" hidden>
+    <div class="toolbar">
+      <div>
+        <h1>Dashboard</h1>
+        <p class="who" id="who"></p>
+      </div>
+      <button id="logout" class="btn-sm btn-ghost" type="button">Log out</button>
+    </div>
+    <div id="stats" class="stats"></div>
+    <nav id="tabs" class="tabs" aria-label="Sections"></nav>
+
+    <section id="tab-posts" hidden>
+      <div class="toolbar">
+        <h2>Blog posts</h2>
+        <a id="newPost" class="btn btn-sm" href="/admin/edit" hidden>+ New post</a>
+      </div>
+      <div class="card table-wrap"><table id="postsTable"></table></div>
+    </section>
+
+    <section id="tab-messages" hidden>
+      <div class="toolbar"><h2>Contact messages</h2></div>
+      <div class="card table-wrap"><table id="messagesTable"></table></div>
+    </section>
+
+    <section id="tab-users" hidden>
+      <div class="toolbar"><h2>Users</h2></div>
+      <div class="card table-wrap"><table id="usersTable"></table></div>
+      <form id="addUser" class="card">
+        <h2>Add a user</h2>
+        <div class="row">
+          <label class="field">Name <input name="name" required maxlength="100"></label>
+          <label class="field">Email <input name="email" type="email" required maxlength="190"></label>
+        </div>
+        <div class="row">
+          <label class="field">Temporary password (8+ characters)
+            <input name="password" type="text" required minlength="8" autocomplete="new-password"></label>
+          <label class="field">Role <select name="role" id="newUserRole"></select></label>
+        </div>
+        <button type="submit" class="btn-sm">Create user</button>
+        <p id="addUserStatus" class="status" role="status"></p>
+      </form>
+    </section>
+
+    <section id="tab-roles" hidden>
+      <div class="toolbar"><h2>Roles &amp; permissions (RBAC)</h2></div>
+      <p class="who">Each user has one role. A role is a set of permissions, and the server checks the permission on
+        every request.</p>
+      <div class="card table-wrap"><table id="rolesTable" class="matrix"></table></div>
+    </section>
+
+    <section id="tab-account" hidden>
+      <div class="toolbar"><h2>My account</h2></div>
+      <form id="pwForm" class="card">
+        <h2>Change password</h2>
+        <label class="field">Current password
+          <input name="current_password" type="password" required autocomplete="current-password"></label>
+        <label class="field">New password (8+ characters)
+          <input name="new_password" type="password" required minlength="8" autocomplete="new-password"></label>
+        <button type="submit" class="btn-sm">Change password</button>
+        <p id="pwStatus" class="status" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <main id="unavailable" hidden>
+    <h1>Staff area unavailable</h1>
+    <p class="sub">The database is not connected. Check the <code>DB_*</code> settings in <code>api/.env</code>
+      and the server logs.</p>
+  </main>
+
+  <footer id="site-footer"></footer>
+  <script src="/site.js"></script>
+  <script src="/admin/admin.js"></script>
+</body>
+</html>

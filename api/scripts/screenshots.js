@@ -4,6 +4,8 @@
 //   npm run screenshots -- path/to/photo.jpg    # in another (default image: ../samples/psoriasis.jpg)
 //
 // Output: ../docs/screenshots/*.png. Set BROWSER_PATH if Chrome/Edge is not found automatically.
+// With the database connected, it also captures the blog, contact and (if SHOT_EMAIL / SHOT_PASSWORD
+// of an admin account are set) the staff dashboard.
 const fs = require('fs');
 const path = require('path');
 const puppeteer = require('puppeteer-core');
@@ -62,6 +64,42 @@ async function analyse(page) {
   await page.goto(APP_URL, { waitUntil: 'networkidle0' });
   await analyse(page);
   await page.screenshot({ path: path.join(OUT, '04-mobile-dark.png'), fullPage: true });
+
+  // Website pages that need the database
+  const health = await (await fetch(new URL('/health', APP_URL))).json();
+  if (health.database && health.database.connected) {
+    await page.setViewport({ width: 1100, height: 760, deviceScaleFactor: 1.5, isMobile: false, hasTouch: false });
+    await page.emulateMediaFeatures([{ name: 'prefers-color-scheme', value: 'light' }]);
+    const open = async (p) => page.goto(new URL(p, APP_URL).href, { waitUntil: 'networkidle0' });
+    await open('/blog');
+    await page.screenshot({ path: path.join(OUT, '05-blog.png'), fullPage: true });
+    const first = await page.$eval('.post-list h2 a', (a) => a.getAttribute('href')).catch(() => null);
+    if (first) {
+      await open(first);
+      await page.screenshot({ path: path.join(OUT, '06-blog-post.png'), fullPage: true });
+    }
+    await open('/contact');
+    await page.screenshot({ path: path.join(OUT, '07-contact.png'), fullPage: true });
+
+    if (process.env.SHOT_EMAIL && process.env.SHOT_PASSWORD) {
+      await open('/admin/');
+      await page.type('#loginForm input[name=email]', process.env.SHOT_EMAIL);
+      await page.type('#loginForm input[name=password]', process.env.SHOT_PASSWORD);
+      await page.click('#loginForm button');
+      await page.waitForSelector('#dash:not([hidden])');
+      await page.waitForSelector('#postsTable tr');
+      await page.screenshot({ path: path.join(OUT, '08-admin-dashboard.png'), fullPage: true });
+      for (const [tab, file] of [['messages', '09-admin-messages.png'], ['roles', '10-admin-roles.png']]) {
+        const btn = await page.$(`#tabs button[data-tab=${tab}]`);
+        if (!btn) continue;
+        await btn.click();
+        await page.waitForSelector(`#tab-${tab} tr`);
+        await page.screenshot({ path: path.join(OUT, file), fullPage: true });
+      }
+    }
+  } else {
+    console.log('Database not connected: skipped blog/contact/admin screenshots');
+  }
 
   await browser.close();
   console.log(`Saved screenshots to ${OUT}`);

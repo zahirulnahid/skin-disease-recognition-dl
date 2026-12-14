@@ -57,9 +57,25 @@ if [ ! -f .env ]; then
   cp .env.example .env
   KEY="$(openssl rand -hex 24)"
   sed -i "s/^API_KEY=.*/API_KEY=${KEY}/" .env
-  say "Created .env with a random API_KEY"
+  sed -i "s/^ADMIN_PASSWORD=.*/ADMIN_PASSWORD=$(openssl rand -base64 18 | tr -d '/+=')/" .env
+  sed -i "s/^DB_SSL=.*/DB_SSL=true/" .env
+  say "Created .env with a random API_KEY and first-admin password"
+else
+  # Older .env from a previous version: add any new settings with their defaults.
+  while IFS= read -r line; do
+    case "$line" in ''|'#'*) continue ;; esac
+    key="${line%%=*}"
+    grep -q "^${key}=" .env || { echo "$line" >> .env; echo "    added missing setting ${key}"; }
+  done < .env.example
+  if grep -q '^ADMIN_PASSWORD=$' .env; then
+    sed -i "s/^ADMIN_PASSWORD=.*/ADMIN_PASSWORD=$(openssl rand -base64 18 | tr -d '/+=')/" .env
+  fi
 fi
 PORT="$(grep -E '^PORT=' .env | cut -d= -f2)"; PORT="${PORT:-3000}"
+if ! grep -qE '^DB_HOST=.+' .env; then
+  echo "    NOTE: DB_HOST is empty - blog, contact form and admin are disabled until you connect"
+  echo "    the RDS database (see docs/aws-free-tier-guide.md, section 'Add the database')."
+fi
 
 # --- 4. systemd service -------------------------------------------------------------------
 say "Installing systemd service '$SERVICE'"
@@ -123,9 +139,18 @@ for _ in $(seq 1 60); do
     curl -fsS "http://127.0.0.1/health"; echo
     TOKEN="$(curl -fsS -m 2 -X PUT http://169.254.169.254/latest/api/token -H 'X-aws-ec2-metadata-token-ttl-seconds: 60' || true)"
     IP="$(curl -fsS -m 2 -H "X-aws-ec2-metadata-token: $TOKEN" http://169.254.169.254/latest/meta-data/public-ipv4 || echo '<EC2_PUBLIC_IP>')"
-    say "Done.  http://${IP}/health"
-    echo "    API key : $(grep -E '^API_KEY=' .env | cut -d= -f2)"
-    echo "    Logs    : sudo journalctl -u ${SERVICE} -f"
+    sleep 3 # give the database connection a moment
+    say "Done.  Website: http://${IP}/    Health: http://${IP}/health"
+    echo "    API key     : $(grep -E '^API_KEY=' .env | cut -d= -f2)"
+    if curl -fsS "http://127.0.0.1/health" | grep -q '"connected":true'; then
+      echo "    Database    : connected"
+      echo "    Staff login : http://${IP}/admin/"
+      echo "      email     : $(grep -E '^ADMIN_EMAIL=' .env | cut -d= -f2)"
+      echo "      password  : $(grep -E '^ADMIN_PASSWORD=' .env | cut -d= -f2)   (only valid if this created the first admin; change it after login)"
+    else
+      echo "    Database    : NOT connected - blog/contact/admin disabled. Set DB_* in .env, then: sudo systemctl restart ${SERVICE}"
+    fi
+    echo "    Logs        : sudo journalctl -u ${SERVICE} -f"
     exit 0
   fi
   sleep 2

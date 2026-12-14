@@ -32,14 +32,17 @@
 | Summary of model performance | [Model performance](#model-performance) below |
 | Deployed best-trade-off model (DenseNet121) as a web app and REST API | [`api/`](api/) |
 | Ensemble prediction at inference time | `POST /api/predict?model=ensemble` (soft voting over the loaded models) |
+| Website: blog, policy pages, contact form, staff area with RBAC, MySQL / AWS RDS | [`api/src/`](api/src/), [`api/public/`](api/public/), see [Website: blog, contact and staff area](#website-blog-contact-and-staff-area) |
 
 ---
 
 ## Skin Disease Classification — Web App & REST API
 
 A web application that classifies a skin photo into one of **16 skin conditions** with a deep-learning model
-(DenseNet121, trained with transfer learning). It includes a browser UI and a REST API. The model runs on CPU
-through ONNX Runtime in Node.js, so you don't need Python, TensorFlow or a GPU to run it.
+(DenseNet121, trained with transfer learning). Around the classifier it is a complete small website: a **blog**,
+**privacy / terms / medical-disclaimer pages**, a **contact form**, and a **staff area with role-based access
+control (RBAC)**. Its data is stored in **MySQL on AWS RDS**. The model runs on CPU through ONNX Runtime in Node.js,
+so you don't need Python, TensorFlow or a GPU to run it.
 
 > ⚠️ **Research prototype — not a medical device.** Predictions are not a diagnosis. Anyone with a skin concern
 > should see a dermatologist.
@@ -48,6 +51,11 @@ through ONNX Runtime in Node.js, so you don't need Python, TensorFlow or a GPU t
   <img src="docs/screenshots/03-result.png" alt="Web app showing a prediction result" width="560">
   &nbsp;
   <img src="docs/screenshots/04-mobile-dark.png" alt="Mobile view in dark mode" width="200">
+</p>
+<p align="center">
+  <img src="docs/screenshots/05-blog.png" alt="Blog" width="380">
+  &nbsp;
+  <img src="docs/screenshots/10-admin-roles.png" alt="Staff dashboard: roles and permissions" width="380">
 </p>
 
 ---
@@ -60,12 +68,14 @@ through ONNX Runtime in Node.js, so you don't need Python, TensorFlow or a GPU t
 5. [Requirements](#requirements)
 6. [Install and run locally](#install-and-run-locally)
 7. [Using the web app](#using-the-web-app)
-8. [Using the REST API](#using-the-rest-api)
-9. [Configuration](#configuration)
-10. [How it works](#how-it-works)
-11. [Optional: convert and serve other models](#optional-convert-and-serve-other-models)
-12. [Optional: deploy to AWS (free tier)](#optional-deploy-to-aws-free-tier)
-13. [Troubleshooting](#troubleshooting)
+8. [Website: blog, contact and staff area](#website-blog-contact-and-staff-area)
+9. [Database (MySQL / AWS RDS)](#database-mysql--aws-rds)
+10. [Using the REST API](#using-the-rest-api)
+11. [Configuration](#configuration)
+12. [How it works](#how-it-works)
+13. [Optional: convert and serve other models](#optional-convert-and-serve-other-models)
+14. [Optional: deploy to AWS (free tier)](#optional-deploy-to-aws-free-tier)
+15. [Troubleshooting](#troubleshooting)
 
 ---
 
@@ -75,7 +85,13 @@ through ONNX Runtime in Node.js, so you don't need Python, TensorFlow or a GPU t
 - **REST API.** `POST /api/predict` takes an image and returns JSON. Usable from any language (curl, Python, PHP, JavaScript…).
 - **Lightweight.** About 29 MB model, about 170 MB RAM, about 30 ms per image on a normal laptop CPU.
 - **Multiple models.** Six architectures were trained. Any of them can be served, or several averaged as an ensemble.
-- **Production basics.** Optional API key, rate limiting, upload size and type checks, security headers.
+- **Website.** Public **blog**, **privacy policy**, **terms of use**, **medical disclaimer**, **contact form** and a 404 page.
+- **Staff area with RBAC.** Login, and three roles (**admin**, **editor**, **author**) built from 9 permissions. Authors
+  write drafts, editors publish them and read messages, and admins also manage users and roles.
+- **Database.** MySQL, run as **AWS RDS** in the cloud. Tables are created automatically on first start.
+- **Privacy by design.** Uploaded photos are never stored, and no tracking or analytics cookies are used.
+- **Security.** scrypt password hashing, HttpOnly session cookies, CSRF protection, rate limits on login, contact
+  and predictions, security headers (CSP), input validation and parameterised SQL.
 - **One-command deployment** to an AWS EC2 free-tier instance (no Docker).
 
 ## Supported conditions
@@ -111,9 +127,18 @@ Per-class reports, confusion matrices and training curves are in [`training/resu
 ├── README.md                     ← you are here
 ├── api/                          Node.js application (this is what you run)
 │   ├── src/
-│   │   ├── server.js             Express server: routes, upload handling, auth, rate limit
-│   │   └── model.js              ONNX model loading, image preprocessing, inference
-│   ├── public/                   Web UI (index.html, app.js, style.css). No build step
+│   │   ├── server.js             Express server: wiring, classifier API, upload handling, rate limits
+│   │   ├── model.js              ONNX model loading, image preprocessing, inference
+│   │   ├── db.js                 MySQL / RDS connection, table schema, RBAC roles & permissions, first admin
+│   │   ├── auth.js               password hashing, sessions, RBAC middleware, CSRF check
+│   │   └── routes/               public.js (blog, contact) · auth.js (login) · admin.js (staff API)
+│   ├── public/                   Website. Plain HTML/CSS/JS, no build step
+│   │   ├── index.html, app.js    classifier
+│   │   ├── blog.html, post.html  blog list and article pages
+│   │   ├── contact.html          contact form
+│   │   ├── privacy/terms/disclaimer.html   policy pages
+│   │   ├── admin/                staff login, dashboard, post editor
+│   │   └── site.js, style.css    shared header/footer, helpers and styles
 │   ├── models/
 │   │   ├── DenseNet121.onnx      model served by default
 │   │   ├── class_names.json      16 class labels (order = model output order)
@@ -142,9 +167,11 @@ Per-class reports, confusion matrices and training curves are in [`training/resu
 | [Node.js](https://nodejs.org/) | **20 or newer** (22 LTS recommended) | `node -v` |
 | npm | comes with Node.js | `npm -v` |
 | [Git](https://git-scm.com/) | any recent version | `git --version` |
+| MySQL **8** or MariaDB **10.4+** (for the blog, contact and staff area) | e.g. [XAMPP](https://www.apachefriends.org/) or [MySQL Community Server](https://dev.mysql.com/downloads/mysql/). On AWS: **RDS** | `mysql --version` |
 
 Works on **Windows 10/11, macOS and Linux**, on x64 or ARM64 (including Apple Silicon).
 Python is **not** needed to run the app. It is only needed for the optional model conversion.
+Without MySQL the classifier still works, but the blog, contact form and staff area are switched off.
 
 ## Install and run locally
 
@@ -161,28 +188,52 @@ npm install
 This downloads the Express server, ONNX Runtime and the image library (`sharp`). Prebuilt binaries are fetched
 for your OS automatically, so no compiler is needed. It takes about 1 minute.
 
-### 3. (Optional) Create a config file
-The app runs with sensible defaults, so you can skip this step. To change settings:
+### 3. Start MySQL
+- **XAMPP (Windows, easiest):** open the *XAMPP Control Panel* and click **Start** next to **MySQL**.
+  The default user is `root` with an empty password.
+- **MySQL Community Server:** make sure the MySQL service is running, and remember the root password you chose.
+
+You don't need to create the database or any tables: the app creates the database `skin_app` and all its
+tables on first start.
+
+### 4. Create the config file
 ```bash
 # macOS / Linux
 cp .env.example .env
 # Windows (PowerShell or cmd)
 copy .env.example .env
 ```
-See [Configuration](#configuration) for the options.
+Open `api/.env` in a text editor and set at least:
+```ini
+DB_HOST=127.0.0.1
+DB_USER=root
+DB_PASSWORD=            # empty for XAMPP, otherwise your MySQL root password
+ADMIN_EMAIL=admin@example.com
+ADMIN_PASSWORD=ChooseAStrongPassword1
+```
+`ADMIN_EMAIL` and `ADMIN_PASSWORD` create the **first admin account** on first start. Change the password after
+logging in. See [Configuration](#configuration) for all options.
 
-### 4. Start the server
+### 5. Start the server
 ```bash
 npm start
 ```
 You should see:
 ```
 [model] loaded DenseNet121 in 400 ms
-[server] listening on http://0.0.0.0:3000  models=DenseNet121
+[server] listening on http://127.0.0.1:3000  models=DenseNet121
+[db] created admin user admin@example.com
+[db] connected to 127.0.0.1/skin_app
 ```
 
-### 5. Open the app
-Go to **http://localhost:3000/** in your browser.
+### 6. Open the website
+| Page | URL |
+|------|-----|
+| Classifier | http://localhost:3000/ |
+| Blog | http://localhost:3000/blog |
+| Contact form | http://localhost:3000/contact |
+| Privacy policy / terms / disclaimer | http://localhost:3000/privacy, `/terms`, `/disclaimer` |
+| **Staff login** | http://localhost:3000/admin/ (use `ADMIN_EMAIL` / `ADMIN_PASSWORD`) |
 
 To stop the server, press `Ctrl + C` in the terminal.
 For development with auto-restart on file changes, use `npm run dev`.
@@ -248,6 +299,86 @@ cd api
 npm run screenshots -- path/to/photo.jpg      # saves to docs/screenshots/
 ```
 
+## Website: blog, contact and staff area
+
+### Blog
+Visitors read published articles at `/blog`. Two introductory posts are created on first start. Staff write posts in
+the dashboard with simple formatting: an empty line starts a new paragraph, `## ` starts a heading, `### ` a
+sub-heading, and `- ` a bullet point. Formatting is applied with safe DOM methods, so post text can never inject HTML
+or scripts.
+
+<img src="docs/screenshots/05-blog.png" alt="Blog list" width="640">
+
+<img src="docs/screenshots/06-blog-post.png" alt="Blog article" width="640">
+
+### Policy pages
+The footer of every page links to the **privacy policy** (`/privacy`), **terms of use** (`/terms`) and **medical
+disclaimer** (`/disclaimer`). The privacy policy describes what the code actually does:
+- photos are analysed in memory and never stored;
+- the database keeps contact messages and staff accounts only;
+- the only cookie is the staff login cookie.
+
+If you change what the app stores, update `api/public/privacy.html` too.
+
+### Contact form
+Visitors send a message at `/contact`. Messages are validated, rate-limited (5 per 10 minutes per IP), protected by
+a hidden spam field, stored in MySQL, and shown to staff whose role allows it.
+
+<img src="docs/screenshots/07-contact.png" alt="Contact form" width="640">
+
+### Staff area and role-based access control (RBAC)
+Staff log in at **`/admin/`**. Each user has **one role**, and each role is a set of **permissions**. The server
+checks the permission on **every request**, and the dashboard also hides what the role can't use.
+
+| Permission | admin | editor | author |
+|------------|:-----:|:------:|:------:|
+| `posts.create`: write new posts (drafts) | ✓ | ✓ | ✓ |
+| `posts.edit_own` / `posts.delete_own`: own posts | ✓ | ✓ | ✓ |
+| `posts.edit_any` / `posts.delete_any`: anyone's posts | ✓ | ✓ | |
+| `posts.publish`: publish / unpublish | ✓ | ✓ | |
+| `messages.read`: read contact messages | ✓ | ✓ | |
+| `messages.delete`: delete contact messages | ✓ | | |
+| `users.manage`: create users, change roles, deactivate | ✓ | | |
+
+Typical workflow: an **author** writes a draft, an **editor** reviews and publishes it, and the **admin** manages
+the team. Safety rules: admins can't remove their own admin role or deactivate themselves, and there must always be
+at least one active admin. Deactivating a user or resetting their password signs them out everywhere.
+
+| Dashboard tab | Who sees it | What it does |
+|---------------|-------------|--------------|
+| Posts | everyone with a post permission | list, create, edit, publish, delete posts |
+| Messages | `messages.read` | read, mark read/unread, reply by email, delete (`messages.delete`) |
+| Users | `users.manage` | add users, change roles, reset passwords, activate/deactivate |
+| Roles & permissions | `users.manage` | the RBAC matrix above, read from the database |
+| My account | everyone | change your own password |
+
+<img src="docs/screenshots/08-admin-dashboard.png" alt="Staff dashboard with posts" width="640">
+
+<img src="docs/screenshots/09-admin-messages.png" alt="Contact messages in the dashboard" width="640">
+
+<img src="docs/screenshots/10-admin-roles.png" alt="Roles and permissions matrix" width="640">
+
+## Database (MySQL / AWS RDS)
+The app connects with the settings `DB_HOST`, `DB_USER`, `DB_PASSWORD`, `DB_NAME` and `DB_SSL`. On start it creates
+the database (if allowed) and these tables:
+
+| Table | Holds |
+|-------|-------|
+| `roles` | admin, editor, author |
+| `permissions` | the 9 permission codes |
+| `role_permissions` | which role has which permission (RBAC mapping) |
+| `users` | staff accounts: name, email, scrypt password hash, role, active flag, last login |
+| `sessions` | login sessions (only a SHA-256 hash of the session token is stored) |
+| `posts` | blog posts: slug, title, excerpt, body, draft/published, author |
+| `contact_messages` | messages from the contact form |
+
+- **Locally:** XAMPP / MySQL on `127.0.0.1` (see [Install and run locally](#install-and-run-locally)).
+- **On AWS:** an **RDS for MySQL** instance (free-tier eligible) in the same VPC as the EC2 server. Set `DB_SSL=true`
+  so the connection is encrypted and the AWS certificate is verified. Step-by-step instructions:
+  [docs/aws-free-tier-guide.md](docs/aws-free-tier-guide.md#7b-add-the-database-aws-rds).
+- **If the database is down**, the classifier keeps working. The blog, contact form and staff area answer *"Database is
+  not available"*, and the app retries the connection every 30 seconds. `GET /health` shows the database status.
+
 ## Using the REST API
 Base URL locally: `http://localhost:3000`
 
@@ -257,6 +388,28 @@ Base URL locally: `http://localhost:3000`
 | `GET`  | `/api/models` | Loaded models with their test metrics |
 | `GET`  | `/api/classes` | The 16 class labels |
 | `POST` | `/api/predict` | Classify an image |
+
+**Website endpoints** (JSON; need the database):
+
+| Method | Endpoint | Access | Description |
+|--------|----------|--------|-------------|
+| `GET` | `/api/posts?page=1` | public | Published posts, 10 per page |
+| `GET` | `/api/posts/:slug` | public | One published post |
+| `POST` | `/api/contact` | public | `{name, email, subject?, message}` |
+| `POST` | `/api/auth/login` | public | `{email, password}`. Sets the `sid` session cookie |
+| `POST` | `/api/auth/logout` | logged in | Ends the session |
+| `GET` | `/api/auth/me` | logged in | Current user, role and permissions |
+| `POST` | `/api/auth/password` | logged in | `{current_password, new_password}` |
+| `GET/POST` | `/api/admin/posts` | post permissions | List / create posts |
+| `GET/PUT/DELETE` | `/api/admin/posts/:id` | own or any (by permission) | Read / update / delete a post |
+| `GET` | `/api/admin/messages` | `messages.read` | Contact messages |
+| `PATCH/DELETE` | `/api/admin/messages/:id` | `messages.read` / `messages.delete` | Mark read / delete |
+| `GET/POST` | `/api/admin/users` | `users.manage` | List / create users |
+| `PATCH` | `/api/admin/users/:id` | `users.manage` | `{role?, is_active?, password?}` |
+| `GET` | `/api/admin/roles` | `users.manage` | Roles with their permissions |
+| `GET` | `/api/admin/stats` | logged in | Dashboard counters |
+
+Without the right permission the API answers `401` (not logged in) or `403` (role not allowed).
 
 ### `POST /api/predict`
 - **Body:** `multipart/form-data` with the image in a field named **`image`** (JPG, PNG, WebP, BMP, GIF, TIFF; max 8 MB)
@@ -341,11 +494,19 @@ Settings come from `api/.env` (copy `api/.env.example`) or from environment vari
 | `HOST` | `0.0.0.0` (`127.0.0.1` in `.env.example`) | Network interface. `127.0.0.1` = this computer only |
 | `MODELS` | `DenseNet121` | Comma-separated models to load; each must exist as `api/models/<Name>.onnx` |
 | `DEFAULT_MODEL` | first of `MODELS` | Model used when the request does not specify one |
-| `API_KEY` | *(empty)* | If set, `/api/*` requests need the header `x-api-key` |
+| `API_KEY` | *(empty)* | If set, the classifier endpoints (`/api/predict`, `/api/models`, `/api/classes`) need the header `x-api-key` |
 | `CORS_ORIGIN` | *(empty = any)* | Comma-separated origins allowed to call the API from a browser |
 | `MAX_UPLOAD_MB` | `8` | Maximum upload size |
-| `RATE_LIMIT_PER_MIN` | `30` | Requests per minute per IP on `/api/*` |
+| `RATE_LIMIT_PER_MIN` | `30` | Predictions per minute per IP |
 | `ORT_THREADS` | `0` | CPU threads for inference (`0` = all cores) |
+| `DB_HOST` | *(empty)* | MySQL host: `127.0.0.1` locally, the RDS endpoint on AWS. Empty = classifier only |
+| `DB_PORT` | `3306` | MySQL port |
+| `DB_USER` / `DB_PASSWORD` | `root` / *(empty)* | MySQL login (RDS: the master user) |
+| `DB_NAME` | `skin_app` | Database name. Created automatically if the user may |
+| `DB_SSL` | `false` | `true` on AWS RDS: encrypted connection with certificate check |
+| `ADMIN_EMAIL` / `ADMIN_PASSWORD` | `admin@example.com` / *(empty)* | Creates the first admin **only when there are no users yet**. Password must be 8+ characters |
+| `SESSION_HOURS` | `12` | How long a staff login lasts |
+| `COOKIE_SECURE` | `false` | `true` when the site is served over HTTPS |
 
 Restart the server after changing `.env`.
 
@@ -379,7 +540,7 @@ Then set `MODELS=DenseNet121,ResNet50` in `api/.env` and restart. The web UI wil
 
 ## Optional: deploy to AWS (free tier)
 > 📘 **New to AWS?** Follow the full click-by-click guide, which covers the free tier, a spending alert,
-> launching, connecting, updating and cleanup: **[docs/aws-free-tier-guide.md](docs/aws-free-tier-guide.md)**
+> launching, connecting, the **RDS database**, updating and cleanup: **[docs/aws-free-tier-guide.md](docs/aws-free-tier-guide.md)**
 
 Quick version:
 
@@ -391,9 +552,12 @@ Quick version:
    git clone https://github.com/zahirulnahid/skin-disease-recognition-dl.git app
    cd app/api && bash deploy/setup-ec2.sh
    ```
-The script installs Node.js and nginx, adds swap, creates `.env` with a random API key, and runs the app as a
-`systemd` service on port 80. It prints the public URL and API key when it finishes. Full details are in
-[`api/README.md`](api/README.md).
+   The script installs Node.js and nginx, adds swap, creates `.env` with a random API key and first-admin password,
+   and runs the app as a `systemd` service on port 80. It prints the public URL and API key when it finishes.
+4. Create an **RDS for MySQL** database (Free tier template, Single-AZ, `db.t4g.micro`, 20 GiB, *Connect to an EC2
+   compute resource* = your instance). Put its endpoint and master password in `~/app/api/.env` (`DB_HOST`,
+   `DB_USER`, `DB_PASSWORD`, `DB_SSL=true`) and run `sudo systemctl restart skin-api`.
+   See [guide step 7b](docs/aws-free-tier-guide.md#7b-add-the-database-aws-rds).
 
 ## Troubleshooting
 | Problem | Fix |
@@ -405,6 +569,12 @@ The script installs Node.js and nginx, adds swap, creates `.env` with a random A
 | In PowerShell, `curl -F` gives a parameter error | Use `curl.exe` instead of `curl` |
 | `401 Invalid or missing x-api-key` | `API_KEY` is set in `.env`. Send that key, or leave it empty for local use |
 | Web page says *Cannot reach the API server* | Check the terminal running `npm start` is still running without errors |
+| `[db] connection failed (ECONNREFUSED)` | MySQL isn't running (start it in XAMPP), or `DB_HOST` / `DB_PORT` is wrong |
+| `[db] connection failed (ER_ACCESS_DENIED_ERROR)` | Wrong `DB_USER` / `DB_PASSWORD` |
+| `[db] connection failed (ETIMEDOUT)` on AWS | The RDS security group doesn't allow port 3306 from the EC2 instance. See the AWS guide |
+| Blog says *temporarily unavailable* / staff area says *unavailable* | The database isn't connected. Check `GET /health` and the server log |
+| `no users yet: set ADMIN_EMAIL and ADMIN_PASSWORD` | Set both in `api/.env` (password 8+ characters) and restart |
+| Forgot the admin password | Another admin can reset it under **Users**. Otherwise, on the server, run `cd api && npm run reset-admin -- you@example.com 'NewPassword123'`. It resets the password and makes the account an active admin |
 
 ## Disclaimer
 This project is for education and research. The model was trained on a limited public dataset and can be wrong,

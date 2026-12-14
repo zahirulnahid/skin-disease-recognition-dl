@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Edit post · Skin Condition Classifier</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header id="site-header"></header>
+  <main class="admin">
+    <p><a href="/admin/#posts">← Back to dashboard</a></p>
+    <h1 id="heading">New post</h1>
+    <p class="who" id="meta"></p>
+
+    <form id="form" class="card" hidden>
+      <label class="field">Title
+        <input name="title" required minlength="3" maxlength="200">
+      </label>
+      <label class="field">Short summary <span>(optional; shown in the blog list. Leave empty to use the start of the post.)</span>
+        <input name="excerpt" maxlength="300">
+      </label>
+      <label class="field">Body
+        <textarea name="body" rows="16" required minlength="10"></textarea>
+      </label>
+      <p class="who">Formatting: leave an empty line between paragraphs · start a line with <code>## </code> for a heading,
+        <code>### </code> for a sub-heading, <code>- </code> for a bullet point.</p>
+      <div class="row">
+        <label class="field">Status
+          <select name="status">
+            <option value="draft">Draft (only staff can see it)</option>
+            <option value="published">Published (public)</option>
+          </select>
+        </label>
+      </div>
+      <p class="who" id="publishNote" hidden>Your role can't publish. Save as a draft and an editor will publish it.</p>
+      <div class="row">
+        <button type="submit" class="btn-sm">Save</button>
+        <button type="button" id="previewBtn" class="btn-sm btn-ghost">Preview</button>
+      </div>
+      <p id="status" class="status" role="status"></p>
+    </form>
+
+    <section id="preview" class="card" hidden>
+      <p class="label">Preview</p>
+      <h1 id="pvTitle"></h1>
+      <div id="pvBody" class="prose"></div>
+    </section>
+    <p id="loadStatus" class="status" role="status"></p>
+  </main>
+  <footer id="site-footer"></footer>
+  <script src="/site.js"></script>
+  <script src="/admin/edit.js"></script>
+</body>
+</html>

@@ -4,14 +4,15 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Skin Condition Classifier</title>
-  <link rel="stylesheet" href="style.css">
+  <meta name="description" content="Upload a skin photo and a deep-learning model ranks 16 possible skin conditions. Research prototype.">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/style.css">
 </head>
 <body>
+  <header id="site-header"></header>
   <main>
-    <header>
-      <h1>Skin Condition Classifier</h1>
-      <p class="sub">Upload a photo of the affected skin. The model ranks 16 possible conditions.</p>
-    </header>
+    <h1>Skin Condition Classifier</h1>
+    <p class="sub">Upload a photo of the affected skin. The model ranks 16 possible conditions.</p>
 
     <section class="card">
       <label id="drop" class="drop" for="file" tabindex="0">
@@ -48,9 +49,12 @@
 
     <p class="disclaimer">
       This is a research prototype, not a medical diagnosis. See a dermatologist about any skin concern,
-      and especially about a mole or spot that is changing.
+      and especially about a mole or spot that is changing. Your photo is not stored:
+      see our <a href="/privacy">privacy policy</a>.
     </p>
   </main>
-  <script src="app.js"></script>
+  <footer id="site-footer"></footer>
+  <script src="/site.js"></script>
+  <script src="/app.js"></script>
 </body>
 </html>

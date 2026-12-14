@@ -6,6 +6,9 @@ const cors = require('cors');
 const helmet = require('helmet');
 const rateLimit = require('express-rate-limit');
 const { ModelRegistry } = require('./model');
+const db = require('./db');
+
+const PUBLIC_DIR = path.join(__dirname, '..', 'public');
 
 const PORT = Number(process.env.PORT) || 3000;
 const HOST = process.env.HOST || '0.0.0.0';
@@ -24,11 +27,21 @@ const app = express();
 app.set('trust proxy', 1); // behind nginx
 app.use(helmet());
 app.use(cors({ origin: process.env.CORS_ORIGIN ? process.env.CORS_ORIGIN.split(',') : '*' }));
-app.use(express.json());
-app.use(
-  '/api/',
-  rateLimit({ windowMs: 60_000, limit: Number(process.env.RATE_LIMIT_PER_MIN) || 30, standardHeaders: true, legacyHeaders: false })
-);
+app.set('etag', false); // API responses carry no ETag, so browsers never serve stale login state (304)
+app.use(express.json({ limit: '200kb' }));
+// API answers depend on who is logged in: never let the browser or a proxy cache them.
+app.use(['/api', '/health'], (_req, res, next) => {
+  res.set('Cache-Control', 'no-store');
+  next();
+});
+// General limit for every API call; predictions get their own, stricter limit below.
+app.use('/api/', rateLimit({ windowMs: 60_000, limit: 300, standardHeaders: true, legacyHeaders: false }));
+const predictLimiter = rateLimit({
+  windowMs: 60_000,
+  limit: Number(process.env.RATE_LIMIT_PER_MIN) || 30,
+  standardHeaders: true,
+  legacyHeaders: false,
+});
 
 const upload = multer({
   storage: multer.memoryStorage(),
@@ -45,12 +58,23 @@ function requireKey(req, res, next) {
   return res.status(401).json({ error: 'Invalid or missing x-api-key header' });
 }
 
-// Web UI (public/index.html) served from the same origin as the API.
-app.use(express.static(path.join(__dirname, '..', 'public'), { maxAge: '1h' }));
+// Website: /, /blog, /contact, /privacy, /terms, /disclaimer, /admin ... (public/*.html)
+app.use(express.static(PUBLIC_DIR, { maxAge: '1h', extensions: ['html'] }));
+app.get('/blog/:slug', (_req, res) => res.sendFile(path.join(PUBLIC_DIR, 'post.html')));
 
 app.get('/health', (_req, res) => {
-  res.json({ status: 'ok', models_loaded: [...registry.sessions.keys()], uptime_s: Math.round(process.uptime()) });
+  res.json({
+    status: 'ok',
+    models_loaded: [...registry.sessions.keys()],
+    database: db.status(),
+    uptime_s: Math.round(process.uptime()),
+  });
 });
+
+// Blog, contact form, login and admin area (MySQL / RDS)
+app.use('/api', require('./routes/public'));
+app.use('/api/auth', require('./routes/auth'));
+app.use('/api/admin', require('./routes/admin'));
 
 app.get('/api/models', requireKey, (_req, res) => {
   res.json({ default: DEFAULT_MODEL, loaded: registry.list(), on_disk: registry.available() });
@@ -65,7 +89,7 @@ app.get('/api/classes', requireKey, (_req, res) => {
 //   ?model=ensemble      average all loaded models
 //   ?model=ResNet50,DenseNet121
 //   ?top=5               number of ranked classes to return
-app.post('/api/predict', requireKey, upload.single('image'), async (req, res, next) => {
+app.post('/api/predict', predictLimiter, requireKey, upload.single('image'), async (req, res, next) => {
   try {
     if (!req.file) return res.status(400).json({ error: 'Send the image as multipart field "image"' });
 
@@ -86,7 +110,10 @@ app.post('/api/predict', requireKey, upload.single('image'), async (req, res, ne
   }
 });
 
-app.use((_req, res) => res.status(404).json({ error: 'Not found' }));
+app.use((req, res) => {
+  if (req.path.startsWith('/api/') || req.path === '/health') return res.status(404).json({ error: 'Not found' });
+  res.status(404).sendFile(path.join(PUBLIC_DIR, '404.html'));
+});
 
 // eslint-disable-next-line no-unused-vars
 app.use((err, _req, res, _next) => {
@@ -110,5 +137,6 @@ app.use((err, _req, res, _next) => {
     console.error(`Models on disk: ${registry.available().join(', ') || '(none)'} - run convert/convert_to_onnx.py first.`);
     process.exit(1);
   }
+  db.init(); // connects in the background and retries; the classifier works meanwhile
   app.listen(PORT, HOST, () => console.log(`[server] listening on http://${HOST}:${PORT}  models=${MODELS.join(',')}`));
 })();

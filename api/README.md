@@ -1,5 +1,10 @@
 # Skin Disease Classification API (Node.js + ONNX)
 
+> **The main, up-to-date documentation is the [project README](../README.md).** It covers the website (blog,
+> policy pages, contact form, staff area with RBAC), the MySQL / AWS RDS database, the full API reference and
+> configuration. AWS setup: [docs/aws-free-tier-guide.md](../docs/aws-free-tier-guide.md). This file covers
+> only the model conversion and the classifier API.
+
 REST API that serves the trained models (ResNet50, DenseNet121, Xception, InceptionV3,
 NASNetMobile, VGG16) for the 16 skin classes in `models/class_names.json`.
 
