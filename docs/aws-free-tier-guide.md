@@ -3,12 +3,12 @@
 This guide takes you from an AWS account to the skin disease web app running live at `http://<your-server-ip>/`,
 staying within the AWS Free Tier. It takes about 20–30 minutes, and you don't need any prior AWS experience.
 
-**What you will build:** one small Linux server (an EC2 instance) running the Node.js website behind nginx, and a
+**What you will build:** one small Linux server (an EC2 instance) running the Node.js website behind nginx (or Apache), and a
 managed MySQL database (RDS) for the blog, contact form and staff accounts.
 
 ```
 Browser ──HTTP :80──► EC2 t3.micro (Amazon Linux 2023)
-                       ├── nginx (port 80)
+                       ├── nginx or Apache (port 80)
                        └── Node.js app (port 3000) ── DenseNet121.onnx
                                 │
                                 └──MySQL :3306 (private, TLS)──► RDS db.t4g.micro / db.t3.micro (MySQL)
@@ -138,21 +138,21 @@ cd app/api && bash deploy/setup-ec2.sh
 ```
 The script runs for about 3–5 minutes and does everything:
 - adds 1 GB of swap memory (the t3.micro only has 1 GB of RAM),
-- installs Node.js 22 and nginx,
+- installs Node.js 22, and nginx unless Apache (`httpd`) is already installed, in which case Apache is reused,
 - installs the app's packages,
-- creates the settings file `.env` with a random **API key** and a random **first-admin password**,
+- creates the settings file `.env` with a random **first-admin password** (the classifier is public: no API key),
 - runs the app as a background service that restarts automatically, also after a reboot,
-- puts nginx in front on port 80.
+- puts the web server (nginx or Apache) in front on port 80. If Apache was showing its own page, the app replaces it.
 
 At the end it prints something like:
 ```
 ==> Done.  Website: http://13.234.56.78/    Health: http://13.234.56.78/health
-    API key     : 3f9c0a...e1
+    API key     : none (classifier is public)
     Database    : NOT connected - blog/contact/admin disabled. Set DB_* in .env, then: sudo systemctl restart skin-api
     Logs        : sudo journalctl -u skin-api -f
 ```
 The classifier already works now. **"Database: NOT connected" is expected at this point**: the next step adds it.
-**Copy the API key.** To see it again later, run `grep API_KEY ~/app/api/.env`.
+Anyone with the link can use the classifier; it is rate-limited to 30 predictions per minute per visitor.
 
 ---
 
@@ -227,8 +227,7 @@ command) and two example blog posts.
 
 ## 8. Open and test the app
 1. In your browser, open **`http://<PUBLIC_IP>/`**. Use **http**, not https.
-2. Paste the **API key** into the *API key* field once; the browser remembers it.
-3. Choose a photo and click **Analyse image**.
+2. Choose a photo and click **Analyse image**.
 
 4. Open **`http://<PUBLIC_IP>/blog`**, then **`/contact`** and send a test message.
 5. Open **`http://<PUBLIC_IP>/admin/`** and log in with `ADMIN_EMAIL` and `ADMIN_PASSWORD` from step 7b. **Change
@@ -238,11 +237,12 @@ command) and two example blog posts.
 Test the API from your PC:
 ```powershell
 curl.exe http://<PUBLIC_IP>/health
-curl.exe -X POST "http://<PUBLIC_IP>/api/predict" -H "x-api-key: <API_KEY>" -F "image=@samples\psoriasis.jpg"
+curl.exe -X POST "http://<PUBLIC_IP>/api/predict" -F "image=@samples\psoriasis.jpg"
 ```
 
-> **Don't want a key?** On the server, run `nano ~/app/api/.env`, delete the value after `API_KEY=`, save with
-> **Ctrl+O, Enter, Ctrl+X**, then run `sudo systemctl restart skin-api`. Anyone with the link can then use it.
+> **Want a private API?** On the server, run `nano ~/app/api/.env`, put a long random value after `API_KEY=`, save
+> with **Ctrl+O, Enter, Ctrl+X**, then run `sudo systemctl restart skin-api`. The web page then shows an *API key*
+> field, and API calls need the header `x-api-key`.
 
 ---
 
@@ -302,7 +302,7 @@ To make sure nothing is ever charged:
 | `ssh: connection timed out` from your PC | Wrong IP (it changes after stop/start), or SSH isn't allowed from your IP in the security group |
 | `Permission denied (publickey)` | Use the username `ec2-user` (Ubuntu: `ubuntu`) and the **same** `.pem` you created with the instance |
 | `npm` gets **Killed** during setup | Out of memory. The setup script adds swap; re-run `bash deploy/setup-ec2.sh` |
-| `401 Invalid or missing x-api-key` | Paste the API key from step 7 into the page, or remove the key (step 8) |
+| `401 Invalid or missing x-api-key` | `API_KEY` is set in `.env`. Paste it into the page, or empty it (step 8) |
 | `/health` shows `"connected":false` with **ETIMEDOUT** | The database's security group doesn't allow the server. In RDS → `skin-db` → **Connectivity & security** → **Connected compute resources**, add the EC2 instance (*Set up EC2 connection*). Also check both are in the **same region and VPC** |
 | `"connected":false` with **ER_ACCESS_DENIED_ERROR** | Wrong `DB_USER` / `DB_PASSWORD` in `.env`. The user is the RDS **master username** (`admin`) |
 | `"connected":false` with **ENOTFOUND** | `DB_HOST` is mistyped. Copy the **Endpoint** again, without `https://` or a port |

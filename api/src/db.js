@@ -95,43 +95,7 @@ const ROLES = {
   },
 };
 
-const SEED_POSTS = [
-  {
-    slug: 'welcome-about-this-project',
-    title: 'Welcome: about this project',
-    excerpt: 'What this skin condition classifier is, who built it, and what it can and cannot do.',
-    body: `This website is a course project by group GRP-A3 (Project 9): "A Comprehensive Multiclass Skin Disease Recognition from Dermatological Images Using Deep Learning".
-
-## What it does
-You upload a photo of skin, and a deep-learning model ranks 16 possible conditions, from acne and eczema to vitiligo and skin cancer, together with "normal skin".
-
-## How it was built
-We trained and compared six convolutional neural networks (InceptionV3, DenseNet121, NASNetMobile, Xception, ResNet50 and VGG16) on about 17,000 images, using the same stratified 80:10:10 train/validation/test split for each. DenseNet121 reached 89.5% accuracy on a balanced test set and is the model this site uses.
-
-## What it cannot do
-This is a research prototype, not a medical device. It can be wrong, especially on photos that look different from its training images. It must never replace a dermatologist.`,
-  },
-  {
-    slug: 'how-the-classifier-works',
-    title: 'How the classifier works',
-    excerpt: 'From your photo to a ranked list of conditions: the steps behind every prediction.',
-    body: `Each prediction goes through four steps on our server.
-
-## 1. Reading the photo
-The photo is decoded, rotated upright using its camera orientation data, and converted to RGB colour.
-
-## 2. Resizing
-It is resized to 224 x 224 pixels, the input size the network was trained on.
-
-## 3. Running the network
-The DenseNet121 network turns the pixels into 16 probabilities that add up to 100%. It runs on an ordinary CPU in about 30 milliseconds.
-
-## 4. Showing the result
-The page shows the most likely condition and the top five. A low top probability means the model is unsure.
-
-Your photo is processed in memory and is never saved: see our privacy policy.`,
-  },
-];
+const SEED_POSTS = require('./seed-posts');
 
 function configured() {
   return Boolean(process.env.DB_HOST);
@@ -188,10 +152,11 @@ async function bootstrapAdmin(conn) {
   console.log(`[db] created admin user ${email}`);
   const [[{ p }]] = await conn.query('SELECT COUNT(*) AS p FROM posts');
   if (p === 0) {
-    for (const post of SEED_POSTS) {
+    // one day apart, oldest first, so the blog has a stable newest-first order
+    for (const [i, post] of SEED_POSTS.entries()) {
       await conn.query(
-        "INSERT INTO posts (slug, title, excerpt, body, status, author_id, published_at) VALUES (?, ?, ?, ?, 'published', ?, UTC_TIMESTAMP())",
-        [post.slug, post.title, post.excerpt, post.body, res.insertId]
+        "INSERT INTO posts (slug, title, excerpt, body, status, author_id, published_at, created_at, updated_at) VALUES (?, ?, ?, ?, 'published', ?, UTC_TIMESTAMP() - INTERVAL ? DAY, UTC_TIMESTAMP() - INTERVAL ? DAY, UTC_TIMESTAMP() - INTERVAL ? DAY)",
+        [post.slug, post.title, post.excerpt, post.body, res.insertId, ...Array(3).fill(SEED_POSTS.length - 1 - i)]
       );
     }
   }

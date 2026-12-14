@@ -65,6 +65,14 @@ async function analyse(page) {
   await analyse(page);
   await page.screenshot({ path: path.join(OUT, '04-mobile-dark.png'), fullPage: true });
 
+  // About page (static, no database needed)
+  await page.setViewport({ width: 1100, height: 760, deviceScaleFactor: 1.5, isMobile: false, hasTouch: false });
+  await page.emulateMediaFeatures([{ name: 'prefers-color-scheme', value: 'light' }]);
+  await page.goto(new URL('/about', APP_URL).href, { waitUntil: 'networkidle0' });
+  await page.$$eval('img[loading=lazy]', (imgs) => imgs.forEach((i) => i.removeAttribute('loading')));
+  await page.waitForFunction(() => [...document.images].every((i) => i.complete));
+  await page.screenshot({ path: path.join(OUT, '11-about.png'), fullPage: true });
+
   // Website pages that need the database
   const health = await (await fetch(new URL('/health', APP_URL))).json();
   if (health.database && health.database.connected) {

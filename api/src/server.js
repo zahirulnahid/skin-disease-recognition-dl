@@ -71,6 +71,11 @@ app.get('/health', (_req, res) => {
   });
 });
 
+// What the web page needs to know before it shows the upload form
+app.get('/api/config', (_req, res) => {
+  res.json({ api_key_required: Boolean(API_KEY), max_upload_mb: MAX_UPLOAD_MB, database: db.status().connected });
+});
+
 // Blog, contact form, login and admin area (MySQL / RDS)
 app.use('/api', require('./routes/public'));
 app.use('/api/auth', require('./routes/auth'));

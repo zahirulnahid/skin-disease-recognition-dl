@@ -242,8 +242,9 @@ For development with auto-restart on file changes, use `npm run dev`.
 Start the server (`npm start` in the `api/` folder), then open **http://localhost:3000/**.
 
 ### Step 1: Open the app
-The page shows an upload box, a **Model** menu and an **API key** field. The **Analyse image** button stays disabled
-until you add a photo.
+The home page shows an upload box on the left and the result panel on the right, followed by *How it works* and the
+list of the 16 conditions the model knows. The **Analyse image** button stays disabled until you add a photo.
+An **API key** field appears only if the server has `API_KEY` set.
 
 <img src="docs/screenshots/01-home.png" alt="Home screen with empty upload box" width="640">
 
@@ -255,7 +256,7 @@ Use any of these three ways:
 - **Paste** an image with **Ctrl+V** (Windows/Linux) or **⌘V** (Mac). For example, right-click a photo on a
   website, choose *Copy image*, then paste it on the page.
 
-A preview appears and the button turns blue.
+A preview appears, the button turns blue, and a **Clear** button lets you start again.
 
 <img src="docs/screenshots/02-image-selected.png" alt="Photo selected and shown as a preview" width="640">
 
@@ -265,12 +266,12 @@ The model was trained on close-up dermatological images, so whole-body photos ar
 ### Step 3: Choose the model (optional)
 - **Model:** the default is DenseNet121. If the server loads more than one model (see
   [Configuration](#configuration)), you can choose another one, or **Ensemble** to average all loaded models.
-- **API key:** leave it **empty** when running locally. Fill it in only if the server has `API_KEY` set, for
-  example on AWS. The browser remembers it.
+- **API key:** only shown when the server has `API_KEY` set. Paste the key once; the browser remembers it.
 
 ### Step 4: Press "Analyse image" and read the result
 After about a second, a result card appears with:
 - **Most likely:** the top predicted condition and the model's confidence.
+- A **low-confidence notice** when the top probability is under 50%, suggesting a clearer close-up.
 - **Top 5 conditions** with probability bars.
 - The model used and the inference time.
 
@@ -302,9 +303,14 @@ npm run screenshots -- path/to/photo.jpg      # saves to docs/screenshots/
 ## Website: blog, contact and staff area
 
 ### Blog
-Visitors read published articles at `/blog`. Two introductory posts are created on first start. Staff write posts in
-the dashboard with simple formatting: an empty line starts a new paragraph, `## ` starts a heading, `### ` a
-sub-heading, and `- ` a bullet point. Formatting is applied with safe DOM methods, so post text can never inject HTML
+Visitors read published articles at `/blog`. On first start the site creates nine general skin-health articles
+(eczema, psoriasis, acne, vitiligo, ringworm, hives, rosacea, scabies and impetigo, and the ABCDE signs of an unusual
+mole). They describe what each condition is and how it commonly looks; they give no treatment or medical advice, and
+every article page carries a "not medical advice" notice. The posts are in
+[`api/src/seed-posts.js`](api/src/seed-posts.js).
+
+Staff write posts in the dashboard with simple formatting: an empty line starts a new paragraph, `## ` starts a
+heading, `### ` a sub-heading, `- ` a bullet point and `**text**` bold. Formatting is applied with safe DOM methods, so post text can never inject HTML
 or scripts.
 
 <img src="docs/screenshots/05-blog.png" alt="Blog list" width="640">
@@ -385,6 +391,7 @@ Base URL locally: `http://localhost:3000`
 | Method | Endpoint | Description |
 |--------|----------|-------------|
 | `GET`  | `/health` | Server status and loaded models |
+| `GET`  | `/api/config` | Public settings for the web page: whether an API key is needed, upload size limit, database status |
 | `GET`  | `/api/models` | Loaded models with their test metrics |
 | `GET`  | `/api/classes` | The 16 class labels |
 | `POST` | `/api/predict` | Classify an image |
@@ -552,8 +559,10 @@ Quick version:
    git clone https://github.com/zahirulnahid/skin-disease-recognition-dl.git app
    cd app/api && bash deploy/setup-ec2.sh
    ```
-   The script installs Node.js and nginx, adds swap, creates `.env` with a random API key and first-admin password,
-   and runs the app as a `systemd` service on port 80. It prints the public URL and API key when it finishes.
+   The script installs Node.js, adds swap, creates `.env` with a random first-admin password, and runs the app as a
+   `systemd` service behind a web server on port 80. If **Apache** (`httpd`) is already installed it is reused as the
+   reverse proxy; otherwise nginx is installed. The classifier is public (no API key) unless you set `API_KEY`.
+   It prints the public URL when it finishes.
 4. Create an **RDS for MySQL** database (Free tier template, Single-AZ, `db.t4g.micro`, 20 GiB, *Connect to an EC2
    compute resource* = your instance). Put its endpoint and master password in `~/app/api/.env` (`DB_HOST`,
    `DB_USER`, `DB_PASSWORD`, `DB_SSL=true`) and run `sudo systemctl restart skin-api`.

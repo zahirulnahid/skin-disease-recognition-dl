@@ -43,9 +43,17 @@ if ! command -v node >/dev/null || [ "$(node -p 'process.versions.node.split("."
     sudo apt-get install -y nodejs
   fi
 fi
-if ! command -v nginx >/dev/null; then
-  say "Installing nginx"
-  if [ "$PM" = dnf ]; then sudo dnf install -y nginx; else sudo apt-get update -y && sudo apt-get install -y nginx; fi
+# Web server on port 80: reuse Apache if it is already installed (common on EC2 tutorials),
+# otherwise install nginx. Both only forward requests to the Node app on 127.0.0.1:$PORT.
+if command -v httpd >/dev/null || command -v apache2 >/dev/null; then
+  WEB=apache
+  say "Apache is already installed - using it as the reverse proxy (no nginx needed)"
+else
+  WEB=nginx
+  if ! command -v nginx >/dev/null; then
+    say "Installing nginx"
+    if [ "$PM" = dnf ]; then sudo dnf install -y nginx; else sudo apt-get update -y && sudo apt-get install -y nginx; fi
+  fi
 fi
 
 # --- 3. app deps (production only) --------------------------------------------------------
@@ -55,11 +63,11 @@ npm ci --omit=dev --no-audit --no-fund
 
 if [ ! -f .env ]; then
   cp .env.example .env
-  KEY="$(openssl rand -hex 24)"
-  sed -i "s/^API_KEY=.*/API_KEY=${KEY}/" .env
+  # API_KEY stays empty: the classifier is public on the website (rate-limited per IP).
+  # Put a value in .env if you want the API to be private.
   sed -i "s/^ADMIN_PASSWORD=.*/ADMIN_PASSWORD=$(openssl rand -base64 18 | tr -d '/+=')/" .env
   sed -i "s/^DB_SSL=.*/DB_SSL=true/" .env
-  say "Created .env with a random API_KEY and first-admin password"
+  say "Created .env with a random first-admin password"
 else
   # Older .env from a previous version: add any new settings with their defaults.
   while IFS= read -r line; do
@@ -102,8 +110,34 @@ sudo systemctl daemon-reload
 sudo systemctl enable ${SERVICE} >/dev/null 2>&1
 sudo systemctl restart ${SERVICE}
 
-# --- 5. nginx on :80 -> node --------------------------------------------------------------
-say "Configuring nginx"
+# --- 5. web server on :80 -> node --------------------------------------------------------
+if [ "$WEB" = apache ]; then
+  say "Configuring Apache"
+  if [ "$PM" = dnf ]; then
+    APACHE_CONF=/etc/httpd/conf.d/${SERVICE}.conf; APACHE_SVC=httpd
+  else
+    APACHE_CONF=/etc/apache2/sites-available/${SERVICE}.conf; APACHE_SVC=apache2
+    sudo a2enmod proxy proxy_http >/dev/null
+    sudo a2dissite 000-default >/dev/null 2>&1 || true
+  fi
+  # The first <VirtualHost *:80> answers every request, so the app replaces the default page.
+  sudo tee "$APACHE_CONF" >/dev/null <<EOF
+<VirtualHost *:80>
+    ServerName localhost
+    LimitRequestBody 10485760
+    ProxyRequests Off
+    ProxyPreserveHost On
+    ProxyTimeout 60
+    ProxyPass / http://127.0.0.1:${PORT}/
+    ProxyPassReverse / http://127.0.0.1:${PORT}/
+</VirtualHost>
+EOF
+  if [ "$PM" = apt ]; then sudo a2ensite ${SERVICE} >/dev/null; fi
+  sudo apachectl configtest
+  sudo systemctl enable ${APACHE_SVC} >/dev/null 2>&1
+  sudo systemctl restart ${APACHE_SVC}
+else
+  say "Configuring nginx"
 NGINX_CONF=/etc/nginx/conf.d/${SERVICE}.conf
 sudo rm -f /etc/nginx/sites-enabled/default   # Ubuntu default site
 sudo tee "$NGINX_CONF" >/dev/null <<EOF
@@ -131,6 +165,7 @@ fi
 sudo nginx -t
 sudo systemctl enable nginx >/dev/null 2>&1
 sudo systemctl restart nginx
+fi
 
 # --- 6. health check ----------------------------------------------------------------------
 say "Waiting for API to load the model"
@@ -141,7 +176,8 @@ for _ in $(seq 1 60); do
     IP="$(curl -fsS -m 2 -H "X-aws-ec2-metadata-token: $TOKEN" http://169.254.169.254/latest/meta-data/public-ipv4 || echo '<EC2_PUBLIC_IP>')"
     sleep 3 # give the database connection a moment
     say "Done.  Website: http://${IP}/    Health: http://${IP}/health"
-    echo "    API key     : $(grep -E '^API_KEY=' .env | cut -d= -f2)"
+    KEYV="$(grep -E '^API_KEY=' .env | cut -d= -f2)"
+    echo "    API key     : ${KEYV:-none (classifier is public)}"
     if curl -fsS "http://127.0.0.1/health" | grep -q '"connected":true'; then
       echo "    Database    : connected"
       echo "    Staff login : http://${IP}/admin/"
