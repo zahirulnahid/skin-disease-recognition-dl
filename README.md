@@ -1,6 +1,6 @@
 # A Comprehensive Multiclass Skin Disease Recognition from Dermatological Images Using Deep Learning
 
-**GRP-A3 · Project 9**
+**GRP-A3 · Project 9** · **Live demo:** http://13.192.184.153/ (AWS free tier, EC2 in Tokyo; the address changes if the server is stopped)
 
 | Team member | ID | GitHub | Role | Contribution |
 |-------------|----|--------|------|--------------|
@@ -292,6 +292,12 @@ default when there is no `api/.env` (`.env.example` sets `127.0.0.1`). Windows m
 When deployed to AWS, use `http://<EC2_PUBLIC_IP>/`.
 
 <img src="docs/screenshots/04-mobile-dark.png" alt="Mobile view in dark mode" width="300">
+
+### About page
+`/about` describes the project, the team, the dataset and method, and the results of all models, with the DenseNet121
+confusion matrix and training curves.
+
+<img src="docs/screenshots/11-about.png" alt="About page with team, results table and confusion matrix" width="640">
 
 ### Updating the screenshots
 The screenshots are generated with your installed Chrome or Edge. With the server running:

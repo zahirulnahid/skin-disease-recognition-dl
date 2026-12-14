@@ -68,7 +68,17 @@ function requireKey(req, res, next) {
 }
 
 // Website: /, /blog, /contact, /privacy, /terms, /disclaimer, /admin ... (public/*.html)
-app.use(express.static(PUBLIC_DIR, { maxAge: '1h', extensions: ['html'] }));
+// Pages are re-checked on every visit (a cheap 304 when unchanged), so updates reach visitors at once;
+// CSS, JS and images are cached for 10 minutes.
+app.use(
+  express.static(PUBLIC_DIR, {
+    maxAge: '10m',
+    extensions: ['html'],
+    setHeaders: (res, file) => {
+      if (file.endsWith('.html')) res.setHeader('Cache-Control', 'no-cache');
+    },
+  })
+);
 app.get('/blog/:slug', (_req, res) => res.sendFile(path.join(PUBLIC_DIR, 'post.html')));
 
 app.get('/health', (_req, res) => {
