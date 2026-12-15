@@ -1,11 +1,11 @@
 # A Comprehensive Multiclass Skin Disease Recognition from Dermatological Images Using Deep Learning
 
-**GRP-A3 · Project 9** · **Live demo:** http://13.192.184.153/ (AWS free tier, EC2 in Tokyo; the address changes if the server is stopped)
+**GRP-A3 · Project 9**
 
 | Team member | ID | GitHub | Role | Contribution |
 |-------------|----|--------|------|--------------|
 | Md. Ataur Rahman | 2511936 | [@ataur28](https://github.com/ataur28) | Cloud Researcher | Research, and AI model development: training and evaluating the six CNN models |
-| Md. Zahirul Islam Nahid | 2511925 | [@zahirulnahid](https://github.com/zahirulnahid) | Cloud Engineer | Web app, REST API and AWS cloud deployment |
+| Md. Zahirul Islam Nahid | 2511925 | [@zahirulnahid](https://github.com/zahirulnahid) | Cloud Engineer | Web app, REST API and cloud deployment |
 | Md. Saifur Rahman | 2221902 | [@saifur-rahman999](https://github.com/saifur-rahman999) | Cloud Engineer | Cloud engineering |
 
 ## Project details
@@ -32,7 +32,7 @@
 | Summary of model performance | [Model performance](#model-performance) below |
 | Deployed best-trade-off model (DenseNet121) as a web app and REST API | [`api/`](api/) |
 | Ensemble prediction at inference time | `POST /api/predict?model=ensemble` (soft voting over the loaded models) |
-| Website: blog, policy pages, contact form, staff area with RBAC, MySQL / AWS RDS | [`api/src/`](api/src/), [`api/public/`](api/public/), see [Website: blog, contact and staff area](#website-blog-contact-and-staff-area) |
+| Website: blog, policy pages, contact form, staff area with RBAC, MySQL database | [`api/src/`](api/src/), [`api/public/`](api/public/), see [Website: blog, contact and staff area](#website-blog-contact-and-staff-area) |
 
 ---
 
@@ -41,7 +41,7 @@
 A web application that classifies a skin photo into one of **16 skin conditions** with a deep-learning model
 (DenseNet121, trained with transfer learning). Around the classifier it is a complete small website: a **blog**,
 **privacy / terms / medical-disclaimer pages**, a **contact form**, and a **staff area with role-based access
-control (RBAC)**. Its data is stored in **MySQL on AWS RDS**. The model runs on CPU through ONNX Runtime in Node.js,
+control (RBAC)**. Its data is stored in **MySQL**. The model runs on CPU through ONNX Runtime in Node.js,
 so you don't need Python, TensorFlow or a GPU to run it.
 
 > ⚠️ **Research prototype — not a medical device.** Predictions are not a diagnosis. Anyone with a skin concern
@@ -69,13 +69,12 @@ so you don't need Python, TensorFlow or a GPU to run it.
 6. [Install and run locally](#install-and-run-locally)
 7. [Using the web app](#using-the-web-app)
 8. [Website: blog, contact and staff area](#website-blog-contact-and-staff-area)
-9. [Database (MySQL / AWS RDS)](#database-mysql--aws-rds)
+9. [Database (MySQL)](#database-mysql)
 10. [Using the REST API](#using-the-rest-api)
 11. [Configuration](#configuration)
 12. [How it works](#how-it-works)
 13. [Optional: convert and serve other models](#optional-convert-and-serve-other-models)
-14. [Optional: deploy to AWS (free tier)](#optional-deploy-to-aws-free-tier)
-15. [Troubleshooting](#troubleshooting)
+14. [Troubleshooting](#troubleshooting)
 
 ---
 
@@ -88,11 +87,10 @@ so you don't need Python, TensorFlow or a GPU to run it.
 - **Website.** Public **blog**, **privacy policy**, **terms of use**, **medical disclaimer**, **contact form** and a 404 page.
 - **Staff area with RBAC.** Login, and three roles (**admin**, **editor**, **author**) built from 9 permissions. Authors
   write drafts, editors publish them and read messages, and admins also manage users and roles.
-- **Database.** MySQL, run as **AWS RDS** in the cloud. Tables are created automatically on first start.
+- **Database.** MySQL (or MariaDB). Tables are created automatically on first start.
 - **Privacy by design.** Uploaded photos are never stored, and no tracking or analytics cookies are used.
 - **Security.** scrypt password hashing, HttpOnly session cookies, CSRF protection, rate limits on login, contact
   and predictions, security headers (CSP), input validation and parameterised SQL.
-- **One-command deployment** to an AWS EC2 free-tier instance (no Docker).
 
 ## Supported conditions
 | # | Class | # | Class |
@@ -129,7 +127,7 @@ Per-class reports, confusion matrices and training curves are in [`training/resu
 │   ├── src/
 │   │   ├── server.js             Express server: wiring, classifier API, upload handling, rate limits
 │   │   ├── model.js              ONNX model loading, image preprocessing, inference
-│   │   ├── db.js                 MySQL / RDS connection, table schema, RBAC roles & permissions, first admin
+│   │   ├── db.js                 MySQL connection, table schema, RBAC roles & permissions, first admin
 │   │   ├── auth.js               password hashing, sessions, RBAC middleware, CSRF check
 │   │   └── routes/               public.js (blog, contact) · auth.js (login) · admin.js (staff API)
 │   ├── public/                   Website. Plain HTML/CSS/JS, no build step
@@ -144,7 +142,6 @@ Per-class reports, confusion matrices and training curves are in [`training/resu
 │   │   ├── class_names.json      16 class labels (order = model output order)
 │   │   └── metrics.json          test metrics shown in the UI and API
 │   ├── convert/                  Keras → ONNX conversion script (only needed for other models)
-│   ├── deploy/setup-ec2.sh       AWS EC2 setup script
 │   ├── scripts/screenshots.js    regenerates the README screenshots (dev only)
 │   ├── .env.example              configuration template
 │   └── package.json
@@ -153,7 +150,6 @@ Per-class reports, confusion matrices and training curves are in [`training/resu
 │   ├── data_splits/              train / validation / test split CSVs, class_names.json
 │   └── results/<Model>/          classification report, confusion matrix, training curves
 ├── docs/
-│   ├── aws-free-tier-guide.md    step-by-step AWS free-tier deployment guide
 │   └── screenshots/              web app screenshots used in this README
 └── samples/                      example image for testing
 ```
@@ -167,7 +163,7 @@ Per-class reports, confusion matrices and training curves are in [`training/resu
 | [Node.js](https://nodejs.org/) | **20 or newer** (22 LTS recommended) | `node -v` |
 | npm | comes with Node.js | `npm -v` |
 | [Git](https://git-scm.com/) | any recent version | `git --version` |
-| MySQL **8** or MariaDB **10.4+** (for the blog, contact and staff area) | e.g. [XAMPP](https://www.apachefriends.org/) or [MySQL Community Server](https://dev.mysql.com/downloads/mysql/). On AWS: **RDS** | `mysql --version` |
+| MySQL **8** or MariaDB **10.4+** (for the blog, contact and staff area) | e.g. [XAMPP](https://www.apachefriends.org/) or [MySQL Community Server](https://dev.mysql.com/downloads/mysql/) | `mysql --version` |
 
 Works on **Windows 10/11, macOS and Linux**, on x64 or ARM64 (including Apple Silicon).
 Python is **not** needed to run the app. It is only needed for the optional model conversion.
@@ -289,7 +285,6 @@ To analyse another photo, add a new one and press **Analyse image** again.
 The page works on mobile browsers and follows the phone's light or dark theme. To use it from a phone on the same
 Wi-Fi network, open `http://<your-computer's-IP>:3000/`. The server must listen on `HOST=0.0.0.0`, which is the
 default when there is no `api/.env` (`.env.example` sets `127.0.0.1`). Windows may ask you to allow Node.js through the firewall.
-When deployed to AWS, use `http://<EC2_PUBLIC_IP>/`.
 
 <img src="docs/screenshots/04-mobile-dark.png" alt="Mobile view in dark mode" width="300">
 
@@ -370,7 +365,7 @@ at least one active admin. Deactivating a user or resetting their password signs
 
 <img src="docs/screenshots/10-admin-roles.png" alt="Roles and permissions matrix" width="640">
 
-## Database (MySQL / AWS RDS)
+## Database (MySQL)
 The app connects with the settings `DB_HOST`, `DB_USER`, `DB_PASSWORD`, `DB_NAME` and `DB_SSL`. On start it creates
 the database (if allowed) and these tables:
 
@@ -385,9 +380,6 @@ the database (if allowed) and these tables:
 | `contact_messages` | messages from the contact form |
 
 - **Locally:** XAMPP / MySQL on `127.0.0.1` (see [Install and run locally](#install-and-run-locally)).
-- **On AWS:** an **RDS for MySQL** instance (free-tier eligible) in the same VPC as the EC2 server. Set `DB_SSL=true`
-  so the connection is encrypted and the AWS certificate is verified. Step-by-step instructions:
-  [docs/aws-free-tier-guide.md](docs/aws-free-tier-guide.md#7b-add-the-database-aws-rds).
 - **If the database is down**, the classifier keeps working. The blog, contact form and staff area answer *"Database is
   not available"*, and the app retries the connection every 30 seconds. `GET /health` shows the database status.
 
@@ -512,11 +504,11 @@ Settings come from `api/.env` (copy `api/.env.example`) or from environment vari
 | `MAX_UPLOAD_MB` | `8` | Maximum upload size |
 | `RATE_LIMIT_PER_MIN` | `30` | Predictions per minute per IP |
 | `ORT_THREADS` | `0` | CPU threads for inference (`0` = all cores) |
-| `DB_HOST` | *(empty)* | MySQL host: `127.0.0.1` locally, the RDS endpoint on AWS. Empty = classifier only |
+| `DB_HOST` | *(empty)* | MySQL host, e.g. `127.0.0.1`. Empty = classifier only |
 | `DB_PORT` | `3306` | MySQL port |
-| `DB_USER` / `DB_PASSWORD` | `root` / *(empty)* | MySQL login (RDS: the master user) |
+| `DB_USER` / `DB_PASSWORD` | `root` / *(empty)* | MySQL login |
 | `DB_NAME` | `skin_app` | Database name. Created automatically if the user may |
-| `DB_SSL` | `false` | `true` on AWS RDS: encrypted connection with certificate check |
+| `DB_SSL` | `false` | `true` for an encrypted connection with certificate check (cloud databases) |
 | `ADMIN_EMAIL` / `ADMIN_PASSWORD` | `admin@example.com` / *(empty)* | Creates the first admin **only when there are no users yet**. Password must be 8+ characters |
 | `SESSION_HOURS` | `12` | How long a staff login lasts |
 | `COOKIE_SECURE` | `false` | `true` when the site is served over HTTPS |
@@ -551,32 +543,6 @@ python convert/convert_to_onnx.py --models ResNet50 Xception    # or: --models a
 Then set `MODELS=DenseNet121,ResNet50` in `api/.env` and restart. The web UI will offer the new models and an
 *Ensemble* option.
 
-## Optional: deploy to AWS (free tier)
-> 📘 **New to AWS?** Follow the full click-by-click guide, which covers the free tier, a spending alert,
-> launching, connecting, the **RDS database**, updating and cleanup: **[docs/aws-free-tier-guide.md](docs/aws-free-tier-guide.md)**
-
-Quick version:
-
-1. Launch an EC2 instance: **Amazon Linux 2023** or **Ubuntu 24.04**, type **t3.micro** (free-tier eligible).
-2. Security group: allow **SSH (22)** from your IP and **HTTP (80)** from anywhere.
-3. SSH in and run:
-   ```bash
-   sudo dnf install -y git        # Ubuntu: sudo apt install -y git
-   git clone https://github.com/zahirulnahid/skin-disease-recognition-dl.git app
-   cd app/api && bash deploy/setup-ec2.sh
-   ```
-   The script installs Node.js, adds swap, creates `.env` with a random first-admin password, and runs the app as a
-   `systemd` service behind a web server on port 80. If **Apache** (`httpd`) is already installed it is reused as the
-   reverse proxy; otherwise nginx is installed. The classifier is public (no API key) unless you set `API_KEY`.
-   It prints the public URL when it finishes.
-4. Database, either way:
-   - **Free and quickest:** MySQL (MariaDB) on the same server: `bash deploy/setup-local-mysql.sh`.
-     It prints the staff login when it finishes.
-   - **Or** create an **RDS for MySQL** database (Free tier template, Single-AZ, `db.t4g.micro`, 20 GiB, *Connect to an EC2
-     compute resource* = your instance). Put its endpoint and master password in `~/app/api/.env` (`DB_HOST`,
-     `DB_USER`, `DB_PASSWORD`, `DB_SSL=true`) and run `sudo systemctl restart skin-api`.
-     See [guide step 7b](docs/aws-free-tier-guide.md#7b-add-the-database-aws-rds).
-
 ## Troubleshooting
 | Problem | Fix |
 |---------|-----|
@@ -589,7 +555,6 @@ Quick version:
 | Web page says *Cannot reach the API server* | Check the terminal running `npm start` is still running without errors |
 | `[db] connection failed (ECONNREFUSED)` | MySQL isn't running (start it in XAMPP), or `DB_HOST` / `DB_PORT` is wrong |
 | `[db] connection failed (ER_ACCESS_DENIED_ERROR)` | Wrong `DB_USER` / `DB_PASSWORD` |
-| `[db] connection failed (ETIMEDOUT)` on AWS | The RDS security group doesn't allow port 3306 from the EC2 instance. See the AWS guide |
 | Blog says *temporarily unavailable* / staff area says *unavailable* | The database isn't connected. Check `GET /health` and the server log |
 | `no users yet: set ADMIN_EMAIL and ADMIN_PASSWORD` | Set both in `api/.env` (password 8+ characters) and restart |
 | Forgot the admin password | Another admin can reset it under **Users**. Otherwise, on the server, run `cd api && npm run reset-admin -- you@example.com 'NewPassword123'`. It resets the password and makes the account an active admin |
