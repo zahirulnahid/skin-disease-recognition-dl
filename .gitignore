@@ -6,3 +6,9 @@ node_modules/
 .venv/
 __pycache__/
 *.pyc
+
+# Private: university assignment report and AWS setup screenshots (not for GitHub)
+assignment/
+*Final Assignment*
+docs/deployment-journey.md
+docs/screenshots/aws/
