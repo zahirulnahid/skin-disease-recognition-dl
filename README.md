@@ -119,6 +119,27 @@ All models were evaluated on a **balanced test set: 80 images per class, 1,280 i
 DenseNet121 is the default. It is within 0.4 % of the best model at about a third of the size.
 Per-class reports, confusion matrices and training curves are in [`training/results/`](training/results/).
 
+## Model Evaluation Metrics
+
+The classification models are assessed
+using the following performance metrics:
+
+| Metric | Purpose |
+|---|---|
+| Accuracy | Measures the overall proportion of correctly classified images. |
+| Precision | Measures the reliability of positive predictions for each class. |
+| Recall | Measures the ability to identify actual instances of each class. |
+| F1-score | Measures the harmonic mean of precision and recall. |
+| Macro F1-score | Evaluates performance by assigning equal importance to each class. |
+| Weighted F1-score | Evaluates performance while accounting for class frequencies. |
+| AUC | Evaluates the model's ability to distinguish between classes. |
+| Confusion Matrix | Identifies class-wise prediction errors and misclassification patterns. |
+
+These metrics provide a comprehensive
+assessment of model performance beyond
+classification accuracy alone.
+
+
 ## Project structure
 ```
 .
