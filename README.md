@@ -559,6 +559,24 @@ Then set `MODELS=DenseNet121,ResNet50` in `api/.env` and restart. The web UI wil
 | `no users yet: set ADMIN_EMAIL and ADMIN_PASSWORD` | Set both in `api/.env` (password 8+ characters) and restart |
 | Forgot the admin password | Another admin can reset it under **Users**. Otherwise, on the server, run `cd api && npm run reset-admin -- you@example.com 'NewPassword123'`. It resets the password and makes the account an active admin |
 
+## Future Research Directions
+
+- Evaluate model generalization using
+  independent clinical datasets.
+- Investigate advanced ensemble learning
+  and model optimization techniques.
+- Extend explainable AI analysis to all
+  trained CNN architectures.
+- Assess model robustness across diverse
+  skin tones, lighting conditions, and
+  image qualities.
+- Investigate lightweight model
+  optimization for resource-constrained
+  cloud and edge environments.
+- Conduct external validation in
+  collaboration with qualified
+  dermatologists.
+
 ## Disclaimer
 This project is for education and research. The model was trained on a limited public dataset and can be wrong,
 especially on photos unlike its training data (lighting, skin tones, body sites, image quality). It must not be used
